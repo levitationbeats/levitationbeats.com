@@ -13,10 +13,10 @@
    "title": "HERO",
    "bpm": 125,
    "key": "Amin",
-   "fam": "Afro",
+   "fam": "Trap",
    "tags": [
-    "#guitar",
-    "#triolet"
+    "Trap",
+    "guitar"
    ]
   },
   {
@@ -24,9 +24,9 @@
    "title": "HANZO",
    "bpm": 150,
    "key": "Dmin",
-   "fam": "Trap",
+   "fam": "Hood Trap",
    "tags": [
-    "#hoodtrap"
+    "Hood Trap"
    ]
   },
   {
@@ -36,7 +36,7 @@
    "key": "Fmin",
    "fam": "RnB",
    "tags": [
-    "#rnb"
+    "RnB"
    ]
   },
   {
@@ -46,8 +46,7 @@
    "key": "Fmin",
    "fam": "Trap",
    "tags": [
-    "#bouyon",
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -57,8 +56,8 @@
    "key": "D#min",
    "fam": "Afro",
    "tags": [
-    "#guitar",
-    "#afro"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -68,7 +67,7 @@
    "key": "Bmin",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -76,10 +75,10 @@
    "title": "SUMMER",
    "bpm": 194,
    "key": "A#min",
-   "fam": "RnB",
+   "fam": "Trap",
    "tags": [
-    "#club",
-    "#rnb"
+    "Trap",
+    "club"
    ]
   },
   {
@@ -89,7 +88,7 @@
    "key": "Amin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -97,10 +96,9 @@
    "title": "PATIENT",
    "bpm": 165,
    "key": "Cmin",
-   "fam": "RnB",
+   "fam": "Trap Soul",
    "tags": [
-    "#trapsoul",
-    "#rnb"
+    "Trap Soul"
    ]
   },
   {
@@ -110,7 +108,7 @@
    "key": "Emin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -120,8 +118,8 @@
    "key": "Fmin",
    "fam": "Drill",
    "tags": [
-    "#guitar",
-    "#drill"
+    "Drill",
+    "guitar"
    ]
   },
   {
@@ -131,7 +129,7 @@
    "key": "Amin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -141,8 +139,8 @@
    "key": "Cmin",
    "fam": "Drill",
    "tags": [
-    "#sexy",
-    "#drill"
+    "Drill",
+    "sexy"
    ]
   },
   {
@@ -152,8 +150,8 @@
    "key": "Amin",
    "fam": "Afro",
    "tags": [
-    "#spanish",
-    "#guitar"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -163,8 +161,7 @@
    "key": "A#min",
    "fam": "Afro",
    "tags": [
-    "#love",
-    "#afro"
+    "Afro"
    ]
   },
   {
@@ -174,7 +171,7 @@
    "key": "Amin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -182,9 +179,9 @@
    "title": "CA Y EST",
    "bpm": 155,
    "key": "Fmin",
-   "fam": "Trap",
+   "fam": "Zouk",
    "tags": [
-    "#trap"
+    "Zouk"
    ]
   },
   {
@@ -194,7 +191,7 @@
    "key": "A#min",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -204,8 +201,8 @@
    "key": "Amin",
    "fam": "Drill",
    "tags": [
-    "#jazz",
-    "#drill"
+    "Drill",
+    "jazz"
    ]
   },
   {
@@ -215,8 +212,7 @@
    "key": "Amin",
    "fam": "Drill",
    "tags": [
-    "#brazilian",
-    "#drill"
+    "Drill"
    ]
   },
   {
@@ -226,7 +222,7 @@
    "key": "",
    "fam": "RnB",
    "tags": [
-    "#rnb"
+    "RnB"
    ]
   },
   {
@@ -236,8 +232,8 @@
    "key": "Amin",
    "fam": "Trap",
    "tags": [
-    "#hood",
-    "#sexy"
+    "Trap",
+    "sexy"
    ]
   },
   {
@@ -245,10 +241,10 @@
    "title": "HEAR ME NOW",
    "bpm": 150,
    "key": "C",
-   "fam": "Afro",
+   "fam": "Bouyon",
    "tags": [
-    "#bouyon",
-    "#jazz"
+    "Bouyon",
+    "jazz"
    ]
   },
   {
@@ -256,9 +252,9 @@
    "title": "PSYCHO",
    "bpm": 145,
    "key": "Fmin",
-   "fam": "Trap",
+   "fam": "Hood Trap",
    "tags": [
-    "#hoodtrap"
+    "Hood Trap"
    ]
   },
   {
@@ -266,10 +262,9 @@
    "title": "EMPTY",
    "bpm": 140,
    "key": "F#min",
-   "fam": "RnB",
+   "fam": "Trap Soul",
    "tags": [
-    "#trapsoul",
-    "#rnb"
+    "Trap Soul"
    ]
   },
   {
@@ -279,8 +274,8 @@
    "key": "Fmin",
    "fam": "Afro",
    "tags": [
-    "#guitar",
-    "#afrobeat"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -290,7 +285,7 @@
    "key": "Amin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -298,9 +293,9 @@
    "title": "MUMBAI",
    "bpm": 100,
    "key": "F#min",
-   "fam": "Afro",
+   "fam": "Afro Swing",
    "tags": [
-    "#afroswing"
+    "Afro Swing"
    ]
   },
   {
@@ -308,10 +303,9 @@
    "title": "FLASH",
    "bpm": 180,
    "key": "F#min",
-   "fam": "Trap",
+   "fam": "Pop",
    "tags": [
-    "#pop",
-    "#trap"
+    "Pop"
    ]
   },
   {
@@ -321,8 +315,8 @@
    "key": "Fmin",
    "fam": "Drill",
    "tags": [
-    "#melodique",
-    "#drill"
+    "Drill",
+    "mélodique"
    ]
   },
   {
@@ -330,10 +324,10 @@
    "title": "A JAMAIS",
    "bpm": 125,
    "key": "Amin",
-   "fam": "Piano",
+   "fam": "Trap",
    "tags": [
-    "#mélancolique",
-    "#piano"
+    "Trap",
+    "piano"
    ]
   },
   {
@@ -341,9 +335,9 @@
    "title": "DON'T DESERVE",
    "bpm": 124,
    "key": "Gmin",
-   "fam": "Piano",
+   "fam": "Trap",
    "tags": [
-    "#piano trap"
+    "Trap"
    ]
   },
   {
@@ -351,10 +345,10 @@
    "title": "DJANET",
    "bpm": 121,
    "key": "D#min",
-   "fam": "Piano",
+   "fam": "Trap",
    "tags": [
-    "#trap",
-    "#piano"
+    "Trap",
+    "piano"
    ]
   },
   {
@@ -362,10 +356,9 @@
    "title": "CALL ME",
    "bpm": 165,
    "key": "Fmin",
-   "fam": "Trap",
+   "fam": "Pop",
    "tags": [
-    "#pop",
-    "#trap"
+    "Pop"
    ]
   },
   {
@@ -373,10 +366,10 @@
    "title": "AVENIR",
    "bpm": 117,
    "key": "D#min",
-   "fam": "Piano",
+   "fam": "Trap",
    "tags": [
-    "#mélancolique",
-    "#piano"
+    "Trap",
+    "piano"
    ]
   },
   {
@@ -386,8 +379,8 @@
    "key": "Emin",
    "fam": "Afro",
    "tags": [
-    "#guitar",
-    "#afro"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -397,8 +390,8 @@
    "key": "C#min",
    "fam": "Trap",
    "tags": [
-    "#piano",
-    "#trap"
+    "Trap",
+    "piano"
    ]
   },
   {
@@ -408,8 +401,8 @@
    "key": "Amin",
    "fam": "Afro",
    "tags": [
-    "#guitar",
-    "#afro"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -419,8 +412,7 @@
    "key": "C#min",
    "fam": "RnB",
    "tags": [
-    "#afro",
-    "#swing"
+    "RnB"
    ]
   },
   {
@@ -428,10 +420,10 @@
    "title": "MIND",
    "bpm": 148,
    "key": "Cmin",
-   "fam": "Trap",
+   "fam": "Hood Trap",
    "tags": [
-    "#dark",
-    "#hoodtrap"
+    "Hood Trap",
+    "dark"
    ]
   },
   {
@@ -439,10 +431,10 @@
    "title": "LA GRINTA 2",
    "bpm": 128,
    "key": "D#min",
-   "fam": "Drill",
+   "fam": "Afro",
    "tags": [
-    "#afro",
-    "#harp"
+    "Afro",
+    "harp"
    ]
   },
   {
@@ -452,8 +444,8 @@
    "key": "D#min",
    "fam": "Drill",
    "tags": [
-    "#harp",
-    "#drill"
+    "Drill",
+    "harp"
    ]
   },
   {
@@ -461,10 +453,10 @@
    "title": "KARMA LINK",
    "bpm": 138,
    "key": "D#min",
-   "fam": "Piano",
+   "fam": "Trap",
    "tags": [
-    "#dark",
-    "#piano"
+    "Trap",
+    "dark"
    ]
   },
   {
@@ -474,7 +466,7 @@
    "key": "Amin",
    "fam": "RnB",
    "tags": [
-    "#rnb"
+    "RnB"
    ]
   },
   {
@@ -482,10 +474,10 @@
    "title": "HISTORIA",
    "bpm": 128,
    "key": "Cmin",
-   "fam": "Afro",
+   "fam": "Latin",
    "tags": [
-    "#harmo",
-    "#latin"
+    "Latin",
+    "guitar"
    ]
   },
   {
@@ -495,7 +487,7 @@
    "key": "Cmin",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -505,7 +497,7 @@
    "key": "F#min",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -515,7 +507,7 @@
    "key": "Amin",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -525,8 +517,8 @@
    "key": "D#min",
    "fam": "Drill",
    "tags": [
-    "#dark",
-    "#drill"
+    "Drill",
+    "dark"
    ]
   },
   {
@@ -536,8 +528,8 @@
    "key": "Amin",
    "fam": "RnB",
    "tags": [
-    "#dark",
-    "#rnb"
+    "RnB",
+    "dark"
    ]
   },
   {
@@ -547,8 +539,8 @@
    "key": "Cmin",
    "fam": "Trap",
    "tags": [
-    "#guitar",
-    "#trap"
+    "Trap",
+    "guitar"
    ]
   },
   {
@@ -558,8 +550,8 @@
    "key": "Gmin",
    "fam": "Trap",
    "tags": [
-    "#dark",
-    "#trap"
+    "Trap",
+    "dark"
    ]
   },
   {
@@ -569,7 +561,7 @@
    "key": "Dmin",
    "fam": "Afro",
    "tags": [
-    "#afro"
+    "Afro"
    ]
   },
   {
@@ -579,7 +571,7 @@
    "key": "D#min",
    "fam": "RnB",
    "tags": [
-    "#rnb"
+    "RnB"
    ]
   },
   {
@@ -589,7 +581,7 @@
    "key": "Fmin",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -597,10 +589,9 @@
    "title": "TRUST ME",
    "bpm": 115,
    "key": "Amin",
-   "fam": "RnB",
+   "fam": "Trap Soul",
    "tags": [
-    "#trapsoul",
-    "#rnb"
+    "Trap Soul"
    ]
   },
   {
@@ -610,8 +601,8 @@
    "key": "D#min",
    "fam": "Drill",
    "tags": [
-    "#dark",
-    "#drill"
+    "Drill",
+    "dark"
    ]
   },
   {
@@ -621,7 +612,7 @@
    "key": "A#min",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -631,8 +622,7 @@
    "key": "A#min",
    "fam": "RnB",
    "tags": [
-    "#trapsoul",
-    "#rnb"
+    "RnB"
    ]
   },
   {
@@ -642,8 +632,7 @@
    "key": "Gmin",
    "fam": "Afro",
    "tags": [
-    "#funk",
-    "#do"
+    "Afro"
    ]
   },
   {
@@ -651,10 +640,10 @@
    "title": "MANQUE DE TOI",
    "bpm": 118,
    "key": "Dmin",
-   "fam": "Piano",
+   "fam": "Piano Voix",
    "tags": [
-    "#voix",
-    "#piano"
+    "Piano Voix",
+    "piano"
    ]
   },
   {
@@ -664,7 +653,7 @@
    "key": "Fmin",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -672,9 +661,9 @@
    "title": "CESARIA",
    "bpm": 163,
    "key": "D#min",
-   "fam": "Trap",
+   "fam": "Hood Trap",
    "tags": [
-    "#hoodtrap"
+    "Hood Trap"
    ]
   },
   {
@@ -682,9 +671,9 @@
    "title": "CAMERA",
    "bpm": 138,
    "key": "Fmin",
-   "fam": "RnB",
+   "fam": "2 Step",
    "tags": [
-    "#rnb"
+    "2 Step"
    ]
   },
   {
@@ -694,7 +683,7 @@
    "key": "Amin",
    "fam": "Afro",
    "tags": [
-    "#afro"
+    "Afro"
    ]
   },
   {
@@ -704,7 +693,7 @@
    "key": "Amin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -714,7 +703,7 @@
    "key": "Cmin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -724,7 +713,7 @@
    "key": "Fmin",
    "fam": "Trap",
    "tags": [
-    "#trap"
+    "Trap"
    ]
   },
   {
@@ -734,8 +723,8 @@
    "key": "Fmin",
    "fam": "Afro",
    "tags": [
-    "#guitar",
-    "#afro"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -745,7 +734,7 @@
    "key": "Cmin",
    "fam": "Reggaeton",
    "tags": [
-    "#reggaeton"
+    "Reggaeton"
    ]
   },
   {
@@ -755,8 +744,7 @@
    "key": "",
    "fam": "Afro",
    "tags": [
-    "#afrobeat",
-    "#reggaeton"
+    "Afro"
    ]
   },
   {
@@ -766,8 +754,8 @@
    "key": "D#min",
    "fam": "Afro",
    "tags": [
-    "#guitar",
-    "#afro"
+    "Afro",
+    "guitar"
    ]
   },
   {
@@ -775,10 +763,9 @@
    "title": "AMBITION",
    "bpm": 180,
    "key": "D#min",
-   "fam": "Trap",
+   "fam": "Hip Hop",
    "tags": [
-    "#cigar",
-    "#trap"
+    "Hip Hop"
    ]
   }
  ]
