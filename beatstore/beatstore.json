@@ -93,16 +93,6 @@
    ]
   },
   {
-   "id": "perdu",
-   "title": "PERDU",
-   "bpm": 142,
-   "key": "D#min",
-   "fam": "Drill",
-   "tags": [
-    "#drill"
-   ]
-  },
-  {
    "id": "patient",
    "title": "PATIENT",
    "bpm": 165,
@@ -142,16 +132,6 @@
    "fam": "Reggaeton",
    "tags": [
     "#reggaeton"
-   ]
-  },
-  {
-   "id": "glow",
-   "title": "GLOW",
-   "bpm": 128,
-   "key": "Cmin",
-   "fam": "RnB",
-   "tags": [
-    "#rnb"
    ]
   },
   {
@@ -258,16 +238,6 @@
    "tags": [
     "#hood",
     "#sexy"
-   ]
-  },
-  {
-   "id": "silence",
-   "title": "SILENCE",
-   "bpm": 120,
-   "key": "G#min",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
    ]
   },
   {
@@ -421,27 +391,6 @@
    ]
   },
   {
-   "id": "sand",
-   "title": "SAND",
-   "bpm": 150,
-   "key": "Fmin",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "parc-naan",
-   "title": "PARC NAAN",
-   "bpm": 110,
-   "key": "G#min",
-   "fam": "Afro",
-   "tags": [
-    "#swing",
-    "#afro"
-   ]
-  },
-  {
    "id": "pain",
    "title": "PAIN",
    "bpm": 138,
@@ -464,17 +413,6 @@
    ]
   },
   {
-   "id": "no-regret",
-   "title": "NO REGRET",
-   "bpm": 98,
-   "key": "Gmin",
-   "fam": "Afro",
-   "tags": [
-    "#rnb",
-    "#afro"
-   ]
-  },
-  {
    "id": "miss-me",
    "title": "MISS ME",
    "bpm": 96,
@@ -486,47 +424,6 @@
    ]
   },
   {
-   "id": "lesson",
-   "title": "LESSON",
-   "bpm": 98,
-   "key": "Emin",
-   "fam": "Afro",
-   "tags": [
-    "#afro"
-   ]
-  },
-  {
-   "id": "zenith",
-   "title": "ZENITH",
-   "bpm": 133,
-   "key": "Gmin",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "sepia",
-   "title": "SEPIA",
-   "bpm": 88,
-   "key": "Dmin",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "rainy-day",
-   "title": "RAINY DAY",
-   "bpm": 138,
-   "key": "Amin",
-   "fam": "Trap",
-   "tags": [
-    "#guitar",
-    "#trap"
-   ]
-  },
-  {
    "id": "mind",
    "title": "MIND",
    "bpm": 148,
@@ -535,27 +432,6 @@
    "tags": [
     "#dark",
     "#hoodtrap"
-   ]
-  },
-  {
-   "id": "levels",
-   "title": "LEVELS",
-   "bpm": 118,
-   "key": "Dmin",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "larmes",
-   "title": "LARMES",
-   "bpm": 138,
-   "key": "Fmin",
-   "fam": "Drill",
-   "tags": [
-    "#sexy",
-    "#drill"
    ]
   },
   {
@@ -589,17 +465,6 @@
    "tags": [
     "#dark",
     "#piano"
-   ]
-  },
-  {
-   "id": "jack",
-   "title": "JACK",
-   "bpm": 180,
-   "key": "Gmin",
-   "fam": "Trap",
-   "tags": [
-    "#detroit",
-    "#trap"
    ]
   },
   {
@@ -718,17 +583,6 @@
    ]
   },
   {
-   "id": "blaming",
-   "title": "BLAMING",
-   "bpm": 138,
-   "key": "Amin",
-   "fam": "Drill",
-   "tags": [
-    "#rnb",
-    "#drill"
-   ]
-  },
-  {
    "id": "wanted",
    "title": "WANTED",
    "bpm": 150,
@@ -810,37 +664,6 @@
    "key": "Fmin",
    "fam": "Trap",
    "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "invisible",
-   "title": "INVISIBLE",
-   "bpm": 130,
-   "key": "D#min",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "hotel",
-   "title": "HOTEL",
-   "bpm": 140,
-   "key": "F#min",
-   "fam": "Trap",
-   "tags": [
-    "#trap"
-   ]
-  },
-  {
-   "id": "demain-c-est-loin",
-   "title": "DEMAIN C'EST LOIN",
-   "bpm": 158,
-   "key": "Cmin",
-   "fam": "Trap",
-   "tags": [
-    "#piano",
     "#trap"
    ]
   },
