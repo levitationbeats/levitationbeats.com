@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Beatstore | Levitation Beats</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E0F11'/%3E%3Cpath d='M9 8h4v13h8v3H9z' fill='%23DA2028'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E0F11;--card:#15171A;--card2:#1B1E22;--ink:#ECEDEF;--grey:#9AA0A8;--line:#25282D;--line2:#343840;--red:#DA2028;--mono:"JetBrains Mono",ui-monospace,monospace;--sans:"Bricolage Grotesque",Lato,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased}
+button{font-family:inherit;cursor:pointer;color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.page{min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:18px 40px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:18px;letter-spacing:.14em;white-space:nowrap}.logo span{color:var(--red)}
+.search{flex:1 1 320px;max-width:480px;min-height:44px;border:1px solid var(--line2);border-radius:999px;display:flex;align-items:center;padding:0 18px;gap:10px;color:var(--grey)}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--ink);font:inherit;font-size:15px;outline:none}
+.search input::placeholder{color:var(--grey)}
+.search:focus-within{border-color:var(--ink)}
+.banner{background:var(--red);color:#fff;padding:12px 40px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:center;font-size:15px;text-align:center}
+.banner strong{font-weight:800}
+.wrap{width:100%;max-width:1360px;margin:0 auto;padding:40px 40px 150px;display:flex;flex-direction:column;gap:28px;flex:1}
+.top{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end;justify-content:space-between}
+.top>div:first-child{flex:1 1 520px;display:flex;flex-direction:column;gap:14px}
+h1{margin:0;font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.intro{margin:0;font-size:18px;line-height:1.5;max-width:640px}
+.steps{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}
+.steps div{display:flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.steps b{font-family:var(--mono);color:var(--red);font-weight:600}
+.count{font-size:15px;color:var(--grey);margin-bottom:-12px}
+.layout{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+aside{flex:0 0 240px;display:flex;flex-direction:column;gap:28px;min-width:0}
+.price{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.lab{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--grey);text-transform:uppercase}
+.price .big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price .big b{font-size:36px;font-weight:800;line-height:1.1}
+.price s{font-size:16px;color:var(--grey)}
+.price small,.note{font-size:13px;color:var(--grey);line-height:1.5}
+.fgroup{display:flex;flex-direction:column;gap:12px;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600;border:1px solid var(--line2);background:transparent}
+.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.chip i{font-style:normal;font-family:var(--mono);font-weight:400;font-size:12px;opacity:.6;margin-left:6px}
+.keys{display:flex;flex-wrap:wrap;gap:8px}
+.key{padding:0 12px;min-height:40px;border:1px solid var(--line2);border-radius:8px;background:transparent;font-family:var(--mono);font-size:13px}
+.key[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
+.rng{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:12px;color:var(--grey)}
+.rng div{display:flex;justify-content:space-between}
+input[type=range]{width:100%;accent-color:var(--red);min-height:28px;margin:0}
+.reset{align-self:flex-start;background:none;border:0;color:var(--grey);font-size:13px;text-decoration:underline;padding:6px 0}
+.filtbtn{display:none}
+main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.list{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.row,.head{display:grid;grid-template-columns:56px minmax(0,1fr) 200px 90px 80px 130px;column-gap:20px;align-items:center;padding:10px 20px}
+.head{padding:12px 20px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--grey)}
+.row{background:var(--card);border-top:1px solid var(--line)}
+.row.on{background:var(--card2)}
+.cov{position:relative;width:56px;height:56px;border-radius:8px;border:0;padding:0;overflow:hidden;background:var(--line);display:block}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.cov .ov{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(14,15,17,.62)}
+.cov:hover .ov,.row.on .cov .ov,.cov:focus-visible .ov{display:flex}
+.ttl{font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tags{display:flex;gap:6px;font-size:12px;color:var(--grey);font-family:var(--mono);overflow:hidden}
+.tags span{padding:3px 8px;border:1px solid var(--line2);border-radius:999px;white-space:nowrap}
+.mono{font-family:var(--mono);font-size:13px;color:var(--grey)}
+.take{width:130px;min-height:44px;border-radius:999px;font-size:15px;font-weight:600;border:1px solid var(--line2);background:transparent}
+.take[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
+.empty{padding:40px 20px;text-align:center;color:var(--grey)}
+.maj{font-size:13px;color:var(--grey)}
+.rw{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 28px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.rw div{display:flex;flex-direction:column;gap:6px;flex:1 1 360px}
+.rw b{font-size:20px;font-weight:600}.rw span{font-size:15px;line-height:1.5;color:var(--grey)}
+.rw a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--ink);color:var(--ink);font-size:15px;font-weight:600;text-decoration:none}
+.bar{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:14px 40px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(260px,440px) minmax(0,1.4fr);column-gap:32px;align-items:center;z-index:5}
+.now{display:flex;align-items:center;gap:14px;min-width:0}
+.now .art{flex:0 0 48px;height:48px;border-radius:8px;background:var(--line);overflow:hidden}
+.now .art img{width:100%;height:100%;object-fit:cover;display:block}
+.now b{font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.btns{display:flex;align-items:center;justify-content:center;gap:16px}
+.ib{width:44px;height:44px;border-radius:50%;border:0;background:transparent;display:flex;align-items:center;justify-content:center}
+.ib.pp{width:48px;height:48px;background:var(--ink)}
+.prog{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;color:var(--grey)}
+.track{flex:1;height:20px;display:flex;align-items:center;cursor:pointer;touch-action:none}
+.track div{width:100%;height:4px;background:var(--line2);border-radius:2px;position:relative}
+.track i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red);border-radius:2px}
+.sum{display:flex;align-items:center;justify-content:flex-end;gap:14px;min-width:0}
+.sum>div{text-align:right;min-width:0}
+.sum b{font-size:15px;font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sum small{font-size:12px;color:var(--grey);display:block}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--red);color:#fff;font-weight:800;font-size:16px;text-decoration:none;white-space:nowrap}
+.cta[aria-disabled=true]{opacity:.45;pointer-events:none}
+.cp{min-height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:8px;border-radius:999px;border:1px solid var(--line2);background:transparent;font-size:14px;font-weight:600;white-space:nowrap}
+.cp[hidden]{display:none}
+.msg{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-size:14px;font-weight:600;max-width:min(92vw,520px);text-align:center;z-index:9}
+.msg[hidden]{display:none}
+@media (max-width:1280px){.sum small{display:none}}
+@media (max-width:1100px){.row,.head{grid-template-columns:56px minmax(0,1fr) 90px 80px 130px}.row .tags,.head .htags{display:none}}
+@media (max-width:760px){
+ header{padding:14px 16px}.logo{font-size:16px}.search{flex:1 1 100%;max-width:none;order:3}
+ .banner{padding:10px 16px;font-size:14px;gap:2px 12px}
+ .wrap{padding:24px 16px 190px;gap:20px}
+ h1{font-size:34px}.intro{font-size:16px}
+ .steps{font-size:13px;gap:8px}.steps div{padding:8px 12px}
+ .layout{gap:16px}
+ aside{flex:1 1 100%;gap:16px}
+ .price,.aside-note{display:none}
+ .filtbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;font-size:15px;font-weight:600}
+ .fx{display:none;flex-direction:column;gap:20px}.fx.open{display:flex}
+ .styles{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}.styles::-webkit-scrollbar{display:none}
+ .chip{white-space:nowrap;flex:0 0 auto}
+ .row{grid-template-columns:56px minmax(0,1fr) 104px;column-gap:12px;padding:10px 12px}
+ .row .mono.k,.row .mono.b,.head{display:none}
+ .row .meta{display:block}
+ .take{width:104px}
+ .rw{padding:20px}.rw a{width:100%}
+ .bar{grid-template-columns:minmax(0,1fr) auto;row-gap:10px;column-gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+ .now{grid-column:1;grid-row:1}.now .art{flex-basis:40px;height:40px}.now b{font-size:15px}
+ .ctl{grid-column:2;grid-row:1}.ctl .prog{display:none}.btns{gap:4px}
+ .sum{grid-column:1/-1;grid-row:2;justify-content:space-between}.sum>div{text-align:left}
+ .sum small{display:none}.sum b{font-size:14px;white-space:normal}.cp .txt{display:none}.cp{width:44px;padding:0;justify-content:center}.sum .cp{margin-left:auto}
+ .track-m{display:block}
+}
+.row .meta{display:none;font-family:var(--mono);font-size:12px;color:var(--grey);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.track-m{display:none;grid-column:1/-1;grid-row:3}
+@media (max-width:760px){.track-m{display:flex}}
+@media (prefers-reduced-motion:no-preference){.chip,.take,.key,.cta{transition:background .15s,border-color .15s,color .15s}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+ <div class="logo">LEVITATION<span> BEATS</span></div>
+ <label class="search">
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" stroke="#9AA0A8" stroke-width="2" fill="none"/><path d="M15 15l5 5" stroke="#9AA0A8" stroke-width="2" stroke-linecap="round"/></svg>
+  <input id="q" type="search" placeholder="Chercher une prod, un style, un BPM" autocomplete="off" aria-label="Chercher une prod, un style ou un BPM">
+ </label>
+</header>
+
+<div class="banner" id="banner" hidden></div>
+
+<div class="wrap">
+ <div class="top">
+  <div>
+   <h1>Prods libres</h1>
+   <p class="intro">Les instrus libres de Levitation Beats, en licence exclusive : contrat, stems, MP3 et WAV mixé. Tu écoutes, tu coches, tu envoies, je te réponds avec la suite.</p>
+  </div>
+  <div class="steps"><div><b>1</b>J'écoute</div><div><b>2</b>Je coche</div><div><b>3</b>J'envoie</div></div>
+ </div>
+ <div class="count" id="count" aria-live="polite"></div>
+
+ <div class="layout">
+  <aside>
+   <div class="price">
+    <div class="lab">Prix unique, toutes les prods</div>
+    <div class="big"><b id="pNow">349 $ CA</b><s id="pOld">589 $ CA</s></div>
+    <small id="pSub">Taxe comprise</small>
+   </div>
+   <div class="fgroup">
+    <div class="lab">Style</div>
+    <div class="chips styles" id="styles"></div>
+    <button class="filtbtn" id="filtbtn" type="button" aria-expanded="false" aria-controls="fx">Plus de filtres</button>
+   </div>
+   <div class="fx" id="fx">
+    <div class="fgroup">
+     <div class="lab">BPM</div>
+     <div class="rng"><div><span>Min</span><span id="bmin-v"></span></div><input id="bmin" type="range" aria-label="BPM minimum"></div>
+     <div class="rng"><div><span>Max</span><span id="bmax-v"></span></div><input id="bmax" type="range" aria-label="BPM maximum"></div>
+    </div>
+    <div class="fgroup">
+     <div class="lab">Tonalité</div>
+     <div class="keys" id="keys"></div>
+    </div>
+    <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+   </div>
+   <div class="note aside-note">Extraits de 1 min 30, en streaming uniquement. Pas de téléchargement avant achat.</div>
+  </aside>
+
+  <main>
+   <div class="list">
+    <div class="head"><span></span><span>TITRE</span><span class="htags">TAGS</span><span>BPM</span><span>TON</span><span></span></div>
+    <div id="rows"></div>
+   </div>
+   <div class="maj" id="maj"></div>
+   <div class="rw">
+    <div><b>Tu ne trouves pas ton bonheur ?</b><span>On refait une prod sur mesure autour de ta voix ou de ton idée.</span></div>
+    <a id="rwlink" href="https://levitationbeats.com/reworks">Découvrir les REWORKS</a>
+   </div>
+  </main>
+ </div>
+</div>
+
+<div class="bar">
+ <div class="now"><div class="art" id="nart"></div><b id="ntitle">Aucune lecture</b></div>
+ <div class="ctl">
+  <div class="btns">
+   <button class="ib" id="prev" type="button" aria-label="Prod précédente"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="#ECEDEF"/></svg></button>
+   <button class="ib pp" id="pp" type="button" aria-label="Lecture"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path id="ppi" d="M8 5v14l11-7z" fill="#0E0F11"/></svg></button>
+   <button class="ib" id="next" type="button" aria-label="Prod suivante"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="#ECEDEF"/></svg></button>
+  </div>
+  <div class="prog"><span id="tcur">0:00</span><div class="track" id="track" role="slider" aria-label="Position dans l'extrait" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" tabindex="0"><div><i id="fill"></i></div></div><span id="tdur">1:30</span></div>
+ </div>
+ <div class="sum">
+  <div><b id="sum">Aucune prod choisie</b><small id="sub">Je te réponds sous 24 h avec le contrat et le lien de paiement</small></div>
+  <button class="cp" id="copy" type="button" aria-label="Copier ma sélection" hidden><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7V3h13v14h-4v4H4V7zm2 0h7v8h2V5h-9zM6 9v10h9V9z" fill="#ECEDEF"/></svg><span class="txt">Copier</span></button>
+  <a class="cta" id="send" href="#" aria-disabled="true">Envoyer</a>
+ </div>
+ <div class="track track-m" id="trackm"><div><i id="fillm"></i></div></div>
+</div>
+</div>
+<div class="msg" id="msg" role="status" hidden></div>
+
+<audio id="au" preload="none" controlslist="nodownload noplaybackrate" style="display:none"></audio>
+
+<script>
+(function(){
+'use strict';
+var D,P,all=[],shown=[],sel=new Set(),cur=null,fam='Tout',keys=new Set(),bmin=0,bmax=999,text='';
+var $=function(i){return document.getElementById(i)};
+var au=$('au');
+var PLAY='M8 5v14l11-7z',PAUSE='M6 5h4v14H6zM14 5h4v14h-4z';
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+function money(n){return n.toLocaleString('fr-FR').replace(/ | /g,' ')+' $ CA'}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function promoOn(){return Date.now()<new Date(P.fin).getTime()}
+function price(){return promoOn()?P.prix:P.normal}
+
+function banner(){
+  var b=$('banner'),pn=$('pNow'),po=$('pOld'),ps=$('pSub');
+  var fin=new Date(P.fin),dfmt=fin.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Toronto'}).replace(/^1 /,'1er ');
+  if(promoOn()){
+    var tz=function(x){var p=x.toLocaleDateString('en-CA',{timeZone:'America/Toronto'}).split('-');return Date.UTC(+p[0],p[1]-1,+p[2])},d=Math.round((tz(fin)-tz(new Date()))/864e5),t=d>1?'Plus que '+d+' jours':'Dernier jour';
+    b.innerHTML='<strong>'+t+'</strong><span>'+P.prix+' $ CA (taxe comprise) l’instru au lieu de '+P.normal+' $ CA, jusqu’au '+esc(dfmt)+'.</span>';
+    b.hidden=false;pn.textContent=P.prix+' $ CA';po.textContent=P.normal+' $ CA';po.hidden=false;ps.textContent='Taxe comprise, jusqu’au '+dfmt;
+  }else{
+    b.hidden=true;pn.textContent=P.normal+' $ CA';po.hidden=true;ps.textContent='Taxe comprise';
+  }
+}
+
+function filt(){
+  var q=norm(text).split(/\s+/).filter(Boolean);
+  shown=all.filter(function(x){
+    if(fam!=='Tout'&&x.fam!==fam)return false;
+    if(x.bpm<bmin||x.bpm>bmax)return false;
+    if(keys.size&&!keys.has(x.key))return false;
+    if(q.length){var h=norm(x.title+' '+x.fam+' '+x.tags.join(' ')+' '+x.bpm+' '+x.key);for(var i=0;i<q.length;i++)if(h.indexOf(q[i])<0)return false}
+    return true;
+  });
+}
+
+function rowHtml(x){
+  var on=sel.has(x.id),pl=cur===x.id&&!au.paused;
+  return '<div class="row'+(cur===x.id?' on':'')+'" data-id="'+x.id+'">'+
+   '<button type="button" class="cov" data-a="play" aria-label="'+(pl?'Mettre en pause ':'Écouter ')+esc(x.title)+'"><img src="covers/'+x.id+'.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="ov"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="'+(pl?PAUSE:PLAY)+'" fill="#ECEDEF"/></svg></span></button>'+
+   '<div style="min-width:0"><div class="ttl">'+esc(x.title)+'</div><div class="meta">'+x.bpm+' BPM'+(x.key?' · '+esc(x.key):'')+'</div></div>'+
+   '<div class="tags">'+x.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>'+
+   '<div class="mono b">'+x.bpm+' BPM</div><div class="mono k">'+esc(x.key||'-')+'</div>'+
+   '<button type="button" class="take" data-a="take" aria-pressed="'+on+'">'+(on?'Choisie ✓':'Je prends')+'</button></div>';
+}
+function render(){
+  filt();
+  $('rows').innerHTML=shown.length?shown.map(rowHtml).join(''):'<div class="empty">Aucune prod ne correspond. Essaie d’élargir les filtres.</div>';
+  $('count').textContent=shown.length+(shown.length>1?' prods disponibles':' prod disponible');
+  var c={};all.forEach(function(x){c[x.fam]=(c[x.fam]||0)+1});
+  $('styles').innerHTML=['Tout'].concat(Object.keys(c).sort(function(a,b){return c[b]-c[a]})).map(function(f){return '<button type="button" class="chip" data-f="'+f+'" aria-pressed="'+(fam===f)+'">'+f+'<i>'+(f==='Tout'?all.length:c[f])+'</i></button>'}).join('');
+  bar();
+}
+
+function mailBody(){
+  var l=all.filter(function(x){return sel.has(x.id)}).map(function(x){return '- '+x.title+' ('+x.bpm+' BPM'+(x.key?', '+x.key:'')+')'});
+  return 'Salut,\n\nJe prends :\n'+l.join('\n')+'\n\nMon nom d’artiste : \n';
+}
+function bar(){
+  var n=sel.size,s=$('send'),cp=$('copy');
+  $('sum').textContent=n?n+(n>1?' prods':' prod')+' · '+money(n*price())+' (taxe comprise)':'Aucune prod choisie';
+  s.setAttribute('aria-disabled',n?'false':'true');
+  s.href=n?'mailto:'+P.mail+'?subject='+encodeURIComponent('Beatstore : ma sélection ('+n+')')+'&body='+encodeURIComponent(mailBody()):'#';
+  cp.hidden=!n;
+  var x=all.filter(function(y){return y.id===cur})[0];
+  $('ntitle').textContent=x?x.title:'Aucune lecture';
+  $('nart').innerHTML=x?'<img src="covers/'+x.id+'.jpg" alt="">':'';
+  var pl=!!x&&!au.paused;
+  $('ppi').setAttribute('d',pl?PAUSE:PLAY);$('pp').setAttribute('aria-label',pl?'Mettre en pause':'Lecture');
+}
+function toast(t){var m=$('msg');m.textContent=t;m.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){m.hidden=true},6000)}
+
+function play(id){
+  if(cur===id){if(au.paused)au.play().catch(function(){});else au.pause();return}
+  cur=id;au.src='extraits/'+id+'.mp3';au.play().catch(function(){});
+  paint();
+}
+function step(d){
+  if(!shown.length)return;
+  var i=shown.findIndex(function(x){return x.id===cur});
+  i=i<0?(d>0?0:shown.length-1):(i+d+shown.length)%shown.length;
+  cur=null;play(shown[i].id);
+}
+function paint(){
+  var rows=$('rows').children;
+  for(var i=0;i<rows.length;i++){
+    var r=rows[i],id=r.getAttribute('data-id');if(!id)continue;
+    var on=id===cur,pl=on&&!au.paused;
+    r.classList.toggle('on',on);
+    r.querySelector('path').setAttribute('d',pl?PAUSE:PLAY);
+    r.querySelector('.cov').setAttribute('aria-label',(pl?'Mettre en pause ':'Écouter ')+r.querySelector('.ttl').textContent);
+  }
+  bar();
+}
+function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
+au.addEventListener('timeupdate',function(){
+  var d=au.duration||90,p=Math.min(100,au.currentTime/d*100)+'%';
+  $('fill').style.width=p;$('fillm').style.width=p;$('tcur').textContent=fmt(au.currentTime);
+  $('track').setAttribute('aria-valuenow',Math.round(au.currentTime));
+});
+au.addEventListener('loadedmetadata',function(){$('tdur').textContent=fmt(au.duration)});
+au.addEventListener('play',paint);au.addEventListener('pause',paint);
+au.addEventListener('ended',function(){step(1)});
+au.addEventListener('error',function(){if(cur)toast('Cet extrait ne se charge pas. Réessaie dans un instant.')});
+function seek(e,el){var r=el.getBoundingClientRect();if(au.duration)au.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*au.duration}
+['track','trackm'].forEach(function(i){var el=$(i),dn=false;
+  el.addEventListener('pointerdown',function(e){dn=true;el.setPointerCapture(e.pointerId);seek(e,el)});
+  el.addEventListener('pointermove',function(e){if(dn)seek(e,el)});
+  el.addEventListener('pointerup',function(){dn=false});
+});
+$('track').addEventListener('keydown',function(e){if(!au.duration)return;if(e.key==='ArrowRight')au.currentTime=Math.min(au.duration,au.currentTime+5);if(e.key==='ArrowLeft')au.currentTime=Math.max(0,au.currentTime-5)});
+$('pp').addEventListener('click',function(){if(cur)play(cur);else if(shown.length)play(shown[0].id)});
+$('prev').addEventListener('click',function(){step(-1)});
+$('next').addEventListener('click',function(){step(1)});
+
+$('rows').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-a]');if(!b)return;
+  var id=b.closest('.row').getAttribute('data-id');
+  if(b.getAttribute('data-a')==='play')play(id);
+  else{
+    if(sel.has(id))sel.delete(id);else sel.add(id);
+    b.setAttribute('aria-pressed',sel.has(id));b.textContent=sel.has(id)?'Choisie ✓':'Je prends';
+    store('lb-beatstore-sel',JSON.stringify(Array.from(sel)));bar();
+  }
+});
+$('styles').addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(!b)return;fam=b.getAttribute('data-f');render()});
+$('keys').addEventListener('click',function(e){var b=e.target.closest('[data-k]');if(!b)return;var k=b.getAttribute('data-k');if(keys.has(k))keys.delete(k);else keys.add(k);b.setAttribute('aria-pressed',keys.has(k));render()});
+$('q').addEventListener('input',function(e){text=e.target.value;render()});
+$('filtbtn').addEventListener('click',function(){var o=$('fx').classList.toggle('open');this.setAttribute('aria-expanded',o)});
+function range(){
+  var a=+$('bmin').value,b=+$('bmax').value;
+  if(a>b){if(this===$('bmin'))$('bmax').value=a;else $('bmin').value=b;a=+$('bmin').value;b=+$('bmax').value}
+  bmin=a;bmax=b;$('bmin-v').textContent=a+' BPM';$('bmax-v').textContent=b+' BPM';render();
+}
+$('bmin').addEventListener('input',range);$('bmax').addEventListener('input',range);
+$('reset').addEventListener('click',function(){fam='Tout';keys.clear();text='';$('q').value='';initRange();document.querySelectorAll('#keys .key').forEach(function(k){k.setAttribute('aria-pressed','false')});render()});
+$('send').addEventListener('click',function(e){
+  if(this.getAttribute('aria-disabled')==='true'){e.preventDefault();return}
+  toast('Ton mail est prêt. Si rien ne s’ouvre, clique sur Copier et écris à '+P.mail+'.');
+});
+$('copy').addEventListener('click',function(){
+  var t='À : '+P.mail+'\nObjet : Beatstore : ma sélection ('+sel.size+')\n\n'+mailBody();
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('Sélection copiée. Colle-la dans un mail à '+P.mail+'.')},function(){toast('Copie impossible ici. Écris-moi à '+P.mail+' avec les titres choisis.')});
+});
+function initRange(){
+  var b=all.map(function(x){return x.bpm}),lo=Math.min.apply(null,b),hi=Math.max.apply(null,b);
+  ['bmin','bmax'].forEach(function(i){$(i).min=lo;$(i).max=hi});
+  $('bmin').value=lo;$('bmax').value=hi;bmin=lo;bmax=hi;$('bmin-v').textContent=lo+' BPM';$('bmax-v').textContent=hi+' BPM';
+}
+function boot(d){
+  D=d;P=d.promo;all=d.prods;
+  $('rwlink').href=P.reworks;
+  var dm=new Date(d.maj+'T12:00:00');$('maj').textContent='Liste mise à jour le '+dm.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'})+'. Extraits de 1 min 30 en streaming, pas de téléchargement avant achat.';
+  var ks=Array.from(new Set(all.map(function(x){return x.key}).filter(Boolean))).sort();
+  $('keys').innerHTML=ks.map(function(k){return '<button type="button" class="key" data-k="'+esc(k)+'" aria-pressed="false">'+esc(k)+'</button>'}).join('');
+  var s=store('lb-beatstore-sel');
+  if(s){try{JSON.parse(s).forEach(function(i){if(all.some(function(x){return x.id===i}))sel.add(i)})}catch(e){}}
+  initRange();banner();render();setInterval(banner,36e5);
+}
+fetch('beatstore.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(boot).catch(function(){$('rows').innerHTML='<div class="empty">La liste ne se charge pas. Recharge la page ou écris-moi à levitation.beats@gmail.com.</div>'});
+})();
+</script>
+</body>
+</html>

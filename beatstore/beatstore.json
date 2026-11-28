@@ -1,0 +1,962 @@
+{
+ "maj": "2026-11-27",
+ "promo": {
+  "prix": 349,
+  "normal": 589,
+  "fin": "2027-01-04T23:59:59-05:00",
+  "mail": "levitation.beats@gmail.com",
+  "reworks": "https://levitationbeats.com/reworks"
+ },
+ "prods": [
+  {
+   "id": "hero",
+   "title": "HERO",
+   "bpm": 125,
+   "key": "Amin",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#triolet"
+   ]
+  },
+  {
+   "id": "hanzo",
+   "title": "HANZO",
+   "bpm": 150,
+   "key": "Dmin",
+   "fam": "Trap",
+   "tags": [
+    "#hoodtrap"
+   ]
+  },
+  {
+   "id": "watermelon",
+   "title": "WATERMELON",
+   "bpm": 128,
+   "key": "Fmin",
+   "fam": "RnB",
+   "tags": [
+    "#rnb"
+   ]
+  },
+  {
+   "id": "wanted-ii",
+   "title": "WANTED II",
+   "bpm": 150,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#bouyon",
+    "#trap"
+   ]
+  },
+  {
+   "id": "voyager",
+   "title": "VOYAGER",
+   "bpm": 164,
+   "key": "D#min",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#afro"
+   ]
+  },
+  {
+   "id": "unfinished-business",
+   "title": "UNFINISHED BUSINESS",
+   "bpm": 111,
+   "key": "Bmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "summer",
+   "title": "SUMMER",
+   "bpm": 194,
+   "key": "A#min",
+   "fam": "RnB",
+   "tags": [
+    "#club",
+    "#rnb"
+   ]
+  },
+  {
+   "id": "suerte",
+   "title": "SUERTE",
+   "bpm": 88,
+   "key": "Amin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "perdu",
+   "title": "PERDU",
+   "bpm": 142,
+   "key": "D#min",
+   "fam": "Drill",
+   "tags": [
+    "#drill"
+   ]
+  },
+  {
+   "id": "patient",
+   "title": "PATIENT",
+   "bpm": 165,
+   "key": "Cmin",
+   "fam": "RnB",
+   "tags": [
+    "#trapsoul",
+    "#rnb"
+   ]
+  },
+  {
+   "id": "no-te-vayas",
+   "title": "NO TE VAYAS",
+   "bpm": 95,
+   "key": "Emin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "love-me",
+   "title": "LOVE ME",
+   "bpm": 142,
+   "key": "Fmin",
+   "fam": "Drill",
+   "tags": [
+    "#guitar",
+    "#drill"
+   ]
+  },
+  {
+   "id": "hidden",
+   "title": "HIDDEN",
+   "bpm": 90,
+   "key": "Amin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "glow",
+   "title": "GLOW",
+   "bpm": 128,
+   "key": "Cmin",
+   "fam": "RnB",
+   "tags": [
+    "#rnb"
+   ]
+  },
+  {
+   "id": "freaky",
+   "title": "FREAKY",
+   "bpm": 138,
+   "key": "Cmin",
+   "fam": "Drill",
+   "tags": [
+    "#sexy",
+    "#drill"
+   ]
+  },
+  {
+   "id": "fauna",
+   "title": "FAUNA",
+   "bpm": 86,
+   "key": "Amin",
+   "fam": "Afro",
+   "tags": [
+    "#spanish",
+    "#guitar"
+   ]
+  },
+  {
+   "id": "corazon",
+   "title": "CORAZON",
+   "bpm": 92,
+   "key": "A#min",
+   "fam": "Afro",
+   "tags": [
+    "#love",
+    "#afro"
+   ]
+  },
+  {
+   "id": "conmigo",
+   "title": "CONMIGO",
+   "bpm": 95,
+   "key": "Amin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "ca-y-est",
+   "title": "CA Y EST",
+   "bpm": 155,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "broken",
+   "title": "BROKEN",
+   "bpm": 155,
+   "key": "A#min",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "backwoods",
+   "title": "BACKWOODS",
+   "bpm": 120,
+   "key": "Amin",
+   "fam": "Drill",
+   "tags": [
+    "#jazz",
+    "#drill"
+   ]
+  },
+  {
+   "id": "ay-benito",
+   "title": "AY BENITO",
+   "bpm": 125,
+   "key": "Amin",
+   "fam": "Drill",
+   "tags": [
+    "#brazilian",
+    "#drill"
+   ]
+  },
+  {
+   "id": "avant-toi-rnb",
+   "title": "AVANT TOI",
+   "bpm": 105,
+   "key": "",
+   "fam": "RnB",
+   "tags": [
+    "#rnb"
+   ]
+  },
+  {
+   "id": "all-on-you",
+   "title": "ALL ON YOU",
+   "bpm": 145,
+   "key": "Amin",
+   "fam": "Trap",
+   "tags": [
+    "#hood",
+    "#sexy"
+   ]
+  },
+  {
+   "id": "silence",
+   "title": "SILENCE",
+   "bpm": 120,
+   "key": "G#min",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "hear-me-now-c",
+   "title": "HEAR ME NOW",
+   "bpm": 150,
+   "key": "C",
+   "fam": "Afro",
+   "tags": [
+    "#bouyon",
+    "#jazz"
+   ]
+  },
+  {
+   "id": "psycho",
+   "title": "PSYCHO",
+   "bpm": 145,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#hoodtrap"
+   ]
+  },
+  {
+   "id": "empty",
+   "title": "EMPTY",
+   "bpm": 140,
+   "key": "F#min",
+   "fam": "RnB",
+   "tags": [
+    "#trapsoul",
+    "#rnb"
+   ]
+  },
+  {
+   "id": "ah-bon",
+   "title": "AH BON",
+   "bpm": 122,
+   "key": "Fmin",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#afrobeat"
+   ]
+  },
+  {
+   "id": "prada",
+   "title": "PRADA",
+   "bpm": 88,
+   "key": "Amin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "mumbai",
+   "title": "MUMBAI",
+   "bpm": 100,
+   "key": "F#min",
+   "fam": "Afro",
+   "tags": [
+    "#afroswing"
+   ]
+  },
+  {
+   "id": "flash",
+   "title": "FLASH",
+   "bpm": 180,
+   "key": "F#min",
+   "fam": "Trap",
+   "tags": [
+    "#pop",
+    "#trap"
+   ]
+  },
+  {
+   "id": "corner",
+   "title": "CORNER",
+   "bpm": 142,
+   "key": "Fmin",
+   "fam": "Drill",
+   "tags": [
+    "#melodique",
+    "#drill"
+   ]
+  },
+  {
+   "id": "a-jamais",
+   "title": "A JAMAIS",
+   "bpm": 125,
+   "key": "Amin",
+   "fam": "Piano",
+   "tags": [
+    "#mélancolique",
+    "#piano"
+   ]
+  },
+  {
+   "id": "don-t-deserve",
+   "title": "DON'T DESERVE",
+   "bpm": 124,
+   "key": "Gmin",
+   "fam": "Piano",
+   "tags": [
+    "#piano trap"
+   ]
+  },
+  {
+   "id": "djanet",
+   "title": "DJANET",
+   "bpm": 121,
+   "key": "D#min",
+   "fam": "Piano",
+   "tags": [
+    "#trap",
+    "#piano"
+   ]
+  },
+  {
+   "id": "call-me",
+   "title": "CALL ME",
+   "bpm": 165,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#pop",
+    "#trap"
+   ]
+  },
+  {
+   "id": "avenir",
+   "title": "AVENIR",
+   "bpm": 117,
+   "key": "D#min",
+   "fam": "Piano",
+   "tags": [
+    "#mélancolique",
+    "#piano"
+   ]
+  },
+  {
+   "id": "monaco",
+   "title": "MONACO",
+   "bpm": 111,
+   "key": "Emin",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#afro"
+   ]
+  },
+  {
+   "id": "sand",
+   "title": "SAND",
+   "bpm": 150,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "parc-naan",
+   "title": "PARC NAAN",
+   "bpm": 110,
+   "key": "G#min",
+   "fam": "Afro",
+   "tags": [
+    "#swing",
+    "#afro"
+   ]
+  },
+  {
+   "id": "pain",
+   "title": "PAIN",
+   "bpm": 138,
+   "key": "C#min",
+   "fam": "Trap",
+   "tags": [
+    "#piano",
+    "#trap"
+   ]
+  },
+  {
+   "id": "nova",
+   "title": "NOVA",
+   "bpm": 125,
+   "key": "Amin",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#afro"
+   ]
+  },
+  {
+   "id": "no-regret",
+   "title": "NO REGRET",
+   "bpm": 98,
+   "key": "Gmin",
+   "fam": "Afro",
+   "tags": [
+    "#rnb",
+    "#afro"
+   ]
+  },
+  {
+   "id": "miss-me",
+   "title": "MISS ME",
+   "bpm": 96,
+   "key": "C#min",
+   "fam": "RnB",
+   "tags": [
+    "#afro",
+    "#swing"
+   ]
+  },
+  {
+   "id": "lesson",
+   "title": "LESSON",
+   "bpm": 98,
+   "key": "Emin",
+   "fam": "Afro",
+   "tags": [
+    "#afro"
+   ]
+  },
+  {
+   "id": "zenith",
+   "title": "ZENITH",
+   "bpm": 133,
+   "key": "Gmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "sepia",
+   "title": "SEPIA",
+   "bpm": 88,
+   "key": "Dmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "rainy-day",
+   "title": "RAINY DAY",
+   "bpm": 138,
+   "key": "Amin",
+   "fam": "Trap",
+   "tags": [
+    "#guitar",
+    "#trap"
+   ]
+  },
+  {
+   "id": "mind",
+   "title": "MIND",
+   "bpm": 148,
+   "key": "Cmin",
+   "fam": "Trap",
+   "tags": [
+    "#dark",
+    "#hoodtrap"
+   ]
+  },
+  {
+   "id": "levels",
+   "title": "LEVELS",
+   "bpm": 118,
+   "key": "Dmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "larmes",
+   "title": "LARMES",
+   "bpm": 138,
+   "key": "Fmin",
+   "fam": "Drill",
+   "tags": [
+    "#sexy",
+    "#drill"
+   ]
+  },
+  {
+   "id": "la-grinta-2",
+   "title": "LA GRINTA 2",
+   "bpm": 128,
+   "key": "D#min",
+   "fam": "Drill",
+   "tags": [
+    "#afro",
+    "#harp"
+   ]
+  },
+  {
+   "id": "la-grinta",
+   "title": "LA GRINTA",
+   "bpm": 128,
+   "key": "D#min",
+   "fam": "Drill",
+   "tags": [
+    "#harp",
+    "#drill"
+   ]
+  },
+  {
+   "id": "karma-link",
+   "title": "KARMA LINK",
+   "bpm": 138,
+   "key": "D#min",
+   "fam": "Piano",
+   "tags": [
+    "#dark",
+    "#piano"
+   ]
+  },
+  {
+   "id": "jack",
+   "title": "JACK",
+   "bpm": 180,
+   "key": "Gmin",
+   "fam": "Trap",
+   "tags": [
+    "#detroit",
+    "#trap"
+   ]
+  },
+  {
+   "id": "i-miss-u",
+   "title": "I MISS U",
+   "bpm": 108,
+   "key": "Amin",
+   "fam": "RnB",
+   "tags": [
+    "#rnb"
+   ]
+  },
+  {
+   "id": "historia",
+   "title": "HISTORIA",
+   "bpm": 128,
+   "key": "Cmin",
+   "fam": "Afro",
+   "tags": [
+    "#harmo",
+    "#latin"
+   ]
+  },
+  {
+   "id": "gateaway",
+   "title": "GATEAWAY",
+   "bpm": 154,
+   "key": "Cmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "fusion",
+   "title": "FUSION",
+   "bpm": 132,
+   "key": "F#min",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "fujiwara",
+   "title": "FUJIWARA",
+   "bpm": 133,
+   "key": "Amin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "foreign",
+   "title": "FOREIGN",
+   "bpm": 145,
+   "key": "D#min",
+   "fam": "Drill",
+   "tags": [
+    "#dark",
+    "#drill"
+   ]
+  },
+  {
+   "id": "feel-it",
+   "title": "FEEL IT",
+   "bpm": 115,
+   "key": "Amin",
+   "fam": "RnB",
+   "tags": [
+    "#dark",
+    "#rnb"
+   ]
+  },
+  {
+   "id": "ensemble",
+   "title": "ENSEMBLE",
+   "bpm": 148,
+   "key": "Cmin",
+   "fam": "Trap",
+   "tags": [
+    "#guitar",
+    "#trap"
+   ]
+  },
+  {
+   "id": "drawn",
+   "title": "DRAWN",
+   "bpm": 126,
+   "key": "Gmin",
+   "fam": "Trap",
+   "tags": [
+    "#dark",
+    "#trap"
+   ]
+  },
+  {
+   "id": "c-est-carre",
+   "title": "C'EST CARRÉ",
+   "bpm": 122,
+   "key": "Dmin",
+   "fam": "Afro",
+   "tags": [
+    "#afro"
+   ]
+  },
+  {
+   "id": "by-myself",
+   "title": "BY MYSELF",
+   "bpm": 153,
+   "key": "D#min",
+   "fam": "RnB",
+   "tags": [
+    "#rnb"
+   ]
+  },
+  {
+   "id": "blaming",
+   "title": "BLAMING",
+   "bpm": 138,
+   "key": "Amin",
+   "fam": "Drill",
+   "tags": [
+    "#rnb",
+    "#drill"
+   ]
+  },
+  {
+   "id": "wanted",
+   "title": "WANTED",
+   "bpm": 150,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "trust-me",
+   "title": "TRUST ME",
+   "bpm": 115,
+   "key": "Amin",
+   "fam": "RnB",
+   "tags": [
+    "#trapsoul",
+    "#rnb"
+   ]
+  },
+  {
+   "id": "run",
+   "title": "RUN",
+   "bpm": 142,
+   "key": "D#min",
+   "fam": "Drill",
+   "tags": [
+    "#dark",
+    "#drill"
+   ]
+  },
+  {
+   "id": "on-the-stage",
+   "title": "ON THE STAGE",
+   "bpm": 155,
+   "key": "A#min",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "no-time",
+   "title": "NO TIME",
+   "bpm": 115,
+   "key": "A#min",
+   "fam": "RnB",
+   "tags": [
+    "#trapsoul",
+    "#rnb"
+   ]
+  },
+  {
+   "id": "mapesa",
+   "title": "MAPESA",
+   "bpm": 130,
+   "key": "Gmin",
+   "fam": "Afro",
+   "tags": [
+    "#funk",
+    "#do"
+   ]
+  },
+  {
+   "id": "manque-de-toi",
+   "title": "MANQUE DE TOI",
+   "bpm": 118,
+   "key": "Dmin",
+   "fam": "Piano",
+   "tags": [
+    "#voix",
+    "#piano"
+   ]
+  },
+  {
+   "id": "le-temps",
+   "title": "LE TEMPS",
+   "bpm": 132,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "invisible",
+   "title": "INVISIBLE",
+   "bpm": 130,
+   "key": "D#min",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "hotel",
+   "title": "HOTEL",
+   "bpm": 140,
+   "key": "F#min",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "demain-c-est-loin",
+   "title": "DEMAIN C'EST LOIN",
+   "bpm": 158,
+   "key": "Cmin",
+   "fam": "Trap",
+   "tags": [
+    "#piano",
+    "#trap"
+   ]
+  },
+  {
+   "id": "cesaria",
+   "title": "CESARIA",
+   "bpm": 163,
+   "key": "D#min",
+   "fam": "Trap",
+   "tags": [
+    "#hoodtrap"
+   ]
+  },
+  {
+   "id": "camera",
+   "title": "CAMERA",
+   "bpm": 138,
+   "key": "Fmin",
+   "fam": "RnB",
+   "tags": [
+    "#rnb"
+   ]
+  },
+  {
+   "id": "avec-toi",
+   "title": "AVEC TOI",
+   "bpm": 85,
+   "key": "Amin",
+   "fam": "Afro",
+   "tags": [
+    "#afro"
+   ]
+  },
+  {
+   "id": "volvemos",
+   "title": "VOLVEMOS",
+   "bpm": 94,
+   "key": "Amin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "soltera",
+   "title": "SOLTERA",
+   "bpm": 92,
+   "key": "Cmin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "riderz",
+   "title": "RIDERZ",
+   "bpm": 133,
+   "key": "Fmin",
+   "fam": "Trap",
+   "tags": [
+    "#trap"
+   ]
+  },
+  {
+   "id": "ou-es-tu",
+   "title": "OU ES TU",
+   "bpm": 160,
+   "key": "Fmin",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#afro"
+   ]
+  },
+  {
+   "id": "holbox",
+   "title": "HOLBOX",
+   "bpm": 92,
+   "key": "Cmin",
+   "fam": "Reggaeton",
+   "tags": [
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "fracas",
+   "title": "FRACAS",
+   "bpm": 99,
+   "key": "",
+   "fam": "Afro",
+   "tags": [
+    "#afrobeat",
+    "#reggaeton"
+   ]
+  },
+  {
+   "id": "encore",
+   "title": "ENCORE",
+   "bpm": 105,
+   "key": "D#min",
+   "fam": "Afro",
+   "tags": [
+    "#guitar",
+    "#afro"
+   ]
+  },
+  {
+   "id": "ambition",
+   "title": "AMBITION",
+   "bpm": 180,
+   "key": "D#min",
+   "fam": "Trap",
+   "tags": [
+    "#cigar",
+    "#trap"
+   ]
+  }
+ ]
+}
