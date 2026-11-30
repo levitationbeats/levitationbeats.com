@@ -44,10 +44,6 @@ section{padding:clamp(3rem,7vw,5rem) 0}
 .btn.small{padding:.6rem 1.1rem;font-size:.78rem}
 .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
 
-.promo{background:var(--red);color:#fff;text-align:center;padding:.65rem 1rem;font-weight:700;font-size:.98rem}
-.promo[hidden]{display:none}
-.promo a{color:#fff;text-underline-offset:3px}
-.js-price s,.promo-old{opacity:.65;font-weight:400}
 .amount small s{opacity:.8}
 
 /* Header + hero */
@@ -272,8 +268,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
 </head>
 <body>
 
-<!-- BANDEAU PROMO : s'affiche tout seul du 23 octobre au 5 novembre 2026 (dates réglées dans le script en bas de page) -->
-<div class="promo" id="promo" hidden>Offre anniversaire&nbsp;: 263&nbsp;$US au lieu de 399&nbsp;$US, jusqu'au 5 novembre. <a href="#formulaire">Envoyer mon projet</a></div>
 
 <main>
 
@@ -681,12 +675,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
 </footer>
 
 <script>
-// Configuration à compléter
-var PROMO = {
-  start: Date.parse("2026-10-23T04:00:00Z"),   // 23 octobre 2026, 00 h à Montréal
-  end:   Date.parse("2026-11-06T03:59:00Z"),   // 5 novembre 2026, 23 h 59 (heure de Stripe, UTC-4)
-  price: "263", oldPrice: "599"
-};
+// Configuration
 var REWORKS = {
   calendarUrl: "https://calendar.app.google/MbhMuzNFHVKXQhK56"    // page de rendez-vous de 30 min (Google Agenda)
 };
@@ -877,21 +866,6 @@ var REWORKS = {
       apply();
     }
   })();
-
-  // Offre anniversaire : affichage automatique pendant les 2 semaines
-  var now = Date.now();
-  if (now >= PROMO.start && now <= PROMO.end){
-    var nb = '\u00a0';
-    document.getElementById('promo').hidden = false;
-    var prices = document.querySelectorAll('.js-price');
-    for (var q = 0; q < prices.length; q++){
-      prices[q].innerHTML = PROMO.price + nb + '$US <s class="promo-old">' + PROMO.oldPrice + nb + '$US</s>';
-    }
-    var notes = document.querySelectorAll('.js-price-note');
-    for (var r = 0; r < notes.length; r++){
-      notes[r].textContent = 'offre anniversaire jusqu\'au 5 novembre, taxes comprises, paiement unique';
-    }
-  }
 
   // Envoi du formulaire vers le Google Form, sans quitter la page
   var form = document.getElementById('projectForm'), status = document.getElementById('formStatus');
