@@ -28,16 +28,6 @@
    ]
   },
   {
-   "id": "watermelon",
-   "title": "WATERMELON",
-   "bpm": 128,
-   "key": "Fmin",
-   "fam": "RnB",
-   "tags": [
-    "RnB"
-   ]
-  },
-  {
    "id": "wanted-ii",
    "title": "WANTED II",
    "bpm": 150,
@@ -56,27 +46,6 @@
    "tags": [
     "Afro",
     "guitar"
-   ]
-  },
-  {
-   "id": "unfinished-business",
-   "title": "UNFINISHED BUSINESS",
-   "bpm": 111,
-   "key": "Bmin",
-   "fam": "Trap",
-   "tags": [
-    "Trap"
-   ]
-  },
-  {
-   "id": "summer",
-   "title": "SUMMER",
-   "bpm": 194,
-   "key": "A#min",
-   "fam": "Trap",
-   "tags": [
-    "Trap",
-    "club"
    ]
   },
   {
@@ -128,17 +97,6 @@
    "tags": [
     "Drill",
     "sexy"
-   ]
-  },
-  {
-   "id": "fauna",
-   "title": "FAUNA",
-   "bpm": 86,
-   "key": "Amin",
-   "fam": "Afro",
-   "tags": [
-    "Afro",
-    "guitar"
    ]
   },
   {
@@ -200,16 +158,6 @@
    "fam": "Drill",
    "tags": [
     "Drill"
-   ]
-  },
-  {
-   "id": "avant-toi-rnb",
-   "title": "AVANT TOI",
-   "bpm": 105,
-   "key": "",
-   "fam": "RnB",
-   "tags": [
-    "RnB"
    ]
   },
   {
@@ -349,17 +297,6 @@
    ]
   },
   {
-   "id": "avenir",
-   "title": "AVENIR",
-   "bpm": 117,
-   "key": "D#min",
-   "fam": "Trap",
-   "tags": [
-    "Trap",
-    "piano"
-   ]
-  },
-  {
    "id": "monaco",
    "title": "MONACO",
    "bpm": 111,
@@ -421,17 +358,6 @@
    "fam": "Afro",
    "tags": [
     "Afro",
-    "harp"
-   ]
-  },
-  {
-   "id": "la-grinta",
-   "title": "LA GRINTA",
-   "bpm": 128,
-   "key": "D#min",
-   "fam": "Drill",
-   "tags": [
-    "Drill",
     "harp"
    ]
   },
@@ -531,17 +457,6 @@
    ]
   },
   {
-   "id": "drawn",
-   "title": "DRAWN",
-   "bpm": 126,
-   "key": "Gmin",
-   "fam": "Trap",
-   "tags": [
-    "Trap",
-    "dark"
-   ]
-  },
-  {
    "id": "c-est-carre",
    "title": "C'EST CARRÉ",
    "bpm": 122,
@@ -559,16 +474,6 @@
    "fam": "RnB",
    "tags": [
     "RnB"
-   ]
-  },
-  {
-   "id": "wanted",
-   "title": "WANTED",
-   "bpm": 150,
-   "key": "Fmin",
-   "fam": "Trap",
-   "tags": [
-    "Trap"
    ]
   },
   {
@@ -623,17 +528,6 @@
    ]
   },
   {
-   "id": "manque-de-toi",
-   "title": "MANQUE DE TOI",
-   "bpm": 118,
-   "key": "Dmin",
-   "fam": "Piano Voix",
-   "tags": [
-    "Piano Voix",
-    "piano"
-   ]
-  },
-  {
    "id": "le-temps",
    "title": "LE TEMPS",
    "bpm": 132,
@@ -664,16 +558,6 @@
    ]
   },
   {
-   "id": "avec-toi",
-   "title": "AVEC TOI",
-   "bpm": 85,
-   "key": "Amin",
-   "fam": "Afro",
-   "tags": [
-    "Afro"
-   ]
-  },
-  {
    "id": "volvemos",
    "title": "VOLVEMOS",
    "bpm": 94,
@@ -694,16 +578,6 @@
    ]
   },
   {
-   "id": "riderz",
-   "title": "RIDERZ",
-   "bpm": 133,
-   "key": "Fmin",
-   "fam": "Trap",
-   "tags": [
-    "Trap"
-   ]
-  },
-  {
    "id": "ou-es-tu",
    "title": "OU ES TU",
    "bpm": 160,
@@ -715,16 +589,6 @@
    ]
   },
   {
-   "id": "holbox",
-   "title": "HOLBOX",
-   "bpm": 92,
-   "key": "Cmin",
-   "fam": "Reggaeton",
-   "tags": [
-    "Reggaeton"
-   ]
-  },
-  {
    "id": "fracas",
    "title": "FRACAS",
    "bpm": 99,
@@ -732,17 +596,6 @@
    "fam": "Afro",
    "tags": [
     "Afro"
-   ]
-  },
-  {
-   "id": "encore",
-   "title": "ENCORE",
-   "bpm": 105,
-   "key": "D#min",
-   "fam": "Afro",
-   "tags": [
-    "Afro",
-    "guitar"
    ]
   },
   {
