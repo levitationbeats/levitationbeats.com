@@ -136,6 +136,7 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
 
 /* Message après envoi */
 .msg{position:fixed;left:50%;bottom:calc(var(--bar) + 14px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 14px 12px 18px;border-radius:14px;font-size:14px;font-weight:600;width:max-content;max-width:min(92vw,560px);z-index:40;display:flex;align-items:center;gap:14px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.msg .mtx{flex:1;min-width:0}.msg ol{margin:8px 0 0;padding-left:18px;font-weight:400;line-height:1.5}.msg .mbt{display:flex;flex-direction:column;gap:6px;flex:none}.msg .mx{background:transparent;color:var(--bg);border:1px solid var(--bg)}
 .msg button{flex:0 0 auto;min-height:36px;padding:0 14px;border-radius:999px;border:0;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700}
 
 /* Bureau : interface en un écran, la liste défile dans son cadre */
@@ -211,6 +212,13 @@ h1{font-family:var(--disp);font-weight:900;font-stretch:112%;text-transform:uppe
 .steps2 b,.get2 b{color:var(--ink)}.steps2 i{font-style:normal;color:var(--red);font-family:var(--mono);font-weight:600;margin-right:4px}
 .morebtn{display:none;min-height:40px;padding:0 14px;border:1px dashed var(--line2);background:transparent}
 @media (min-width:761px){.chips.fold .chip.x{display:none}.chips.fold~.morebtn{display:inline-flex;align-items:center;align-self:flex-start}.morebtn{display:inline-flex;align-items:center;align-self:flex-start}}
+.avis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.avis h2{grid-column:1/-1;font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:20px;margin:6px 0 0}
+.avis figure{margin:0;display:flex;gap:12px;align-items:flex-start;background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:16px}
+.avis img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none}
+.avis blockquote{margin:0;font-size:14px;line-height:1.55}
+.avis figcaption{margin-top:8px;font-size:13px;color:var(--grey);font-weight:700}
+@media (max-width:760px){.avis{grid-template-columns:1fr}}
 .faq{background:var(--card2);border:1px solid var(--line);padding:6px 22px}
 .faq h2{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:20px;margin:14px 0 6px}
 .faq details{border-top:1px solid var(--line)}.faq details:first-of-type{border-top:0}
@@ -303,12 +311,17 @@ h1{font-family:var(--disp);font-weight:900;font-stretch:112%;text-transform:uppe
        <div><b>Tu ne trouves pas ton bonheur ?</b><span>On refait une prod sur mesure autour de ta voix ou de ton idée.</span></div>
        <a id="rwlink" href="https://levitationbeats.com/reworks" target="_blank" rel="noopener">Découvrir les REWORKS</a>
       </div>
+      <div class="avis">
+       <h2>Ils ont travaillé avec moi</h2>
+       <figure><img src="../reworks/assets/ruby.jpg" alt="" width="48" height="48" loading="lazy" onerror="this.remove()"><blockquote>« Il a capté direct la vibe du son et l'a transformée en quelque chose de beaucoup plus fort, plus pro, plus moi. »<figcaption>Ruby, rap</figcaption></blockquote></figure>
+       <figure><img src="../reworks/assets/davidson-cruz.jpg" alt="" width="48" height="48" loading="lazy" onerror="this.remove()"><blockquote>« Il a capté l'ambiance tout de suite et m'a rendu une prod qui sonne comme ce que j'avais en tête, mais avec une vraie identité. »<figcaption>Davidson Cruz, reggaeton</figcaption></blockquote></figure>
+      </div>
       <div class="faq">
        <h2>Questions fréquentes</h2>
        <details><summary>C'est quoi, une licence exclusive ?</summary><p>La prod est à toi seul. Je la retire de mon catalogue et personne d'autre ne pourra l'utiliser, dans le monde entier et sans limite de durée.</p></details>
        <details><summary>Qu'est-ce que je reçois ?</summary><p>Le contrat, le MP3, le WAV et les stems. Tout est déjà mixé.</p></details>
-       <details><summary>Comment ça se passe ?</summary><p>Tu coches tes prods et tu envoies. Je te réponds en moins de 24&nbsp;h avec le contrat et un lien de paiement sécurisé. Tu reçois les fichiers après le paiement.</p></details>
-       <details><summary>Je peux payer en dollars canadiens ou en euros ?</summary><p>Le prix est en dollars américains, taxes comprises. Ta banque fait la conversion.</p></details>
+       <details><summary>Comment ça se passe ?</summary><p>Tu coches tes prods et tu envoies. Je vérifie qu'elles sont toujours libres et je te réponds en moins de 24&nbsp;h avec le contrat de licence exclusive (contrat Access) et un lien de paiement sécurisé Stripe. Tu reçois le MP3, le WAV et les stems après le paiement.</p></details>
+       <details><summary>Je peux payer en dollars canadiens ou en euros ?</summary><p>Le prix est en dollars américains, taxes comprises : tu paies exactement 399&nbsp;$US, rien n'est ajouté au paiement. Ta banque fait la conversion.</p></details>
        <details><summary>Je peux faire modifier la prod ?</summary><p>Elle est vendue telle quelle. Pour une prod construite autour de ta voix, c'est <a href="https://levitationbeats.com/reworks" target="_blank" rel="noopener">REWORKS</a>.</p></details>
        <details><summary>Et si la prod vient de partir ?</summary><p>Je te le dis tout de suite et je t'en propose une proche.</p></details>
        <details><summary>Et les droits d'auteur ?</summary><p>Tu gardes 100&nbsp;% de ton master et 50&nbsp;% des droits d'auteur pour tes paroles. En tant que compositeur, je garde 50&nbsp;% des droits d'auteur (SOCAN), 10&nbsp;% des redevances du master et 20&nbsp;% des droits d'interprète. Le crédit « Prod by Levitation Beats » est obligatoire. Tout est écrit dans le contrat que tu signes.</p></details>
@@ -335,7 +348,7 @@ h1{font-family:var(--disp);font-weight:900;font-stretch:112%;text-transform:uppe
  <div class="track track-m" id="trackm"><div><i id="fillm"></i></div></div>
 </div>
 </div>
-<div class="msg" id="msg" role="status" hidden><span id="msgt"></span><button type="button" id="msgb" hidden>Copier ma sélection</button></div>
+<div class="msg" id="msg" role="status" hidden><div class="mtx"><span id="msgt"></span><ol id="msgs" hidden><li>Je vérifie que tes prods sont libres et je te réponds en moins de 24&nbsp;h.</li><li>Tu reçois le contrat Access et un lien de paiement sécurisé Stripe.</li><li>Après le paiement, tu reçois le MP3, le WAV et les stems.</li></ol></div><div class="mbt"><button type="button" id="msgb" hidden>Copier ma sélection</button><button type="button" id="msgx" class="mx" aria-label="Fermer le message">Fermer</button></div></div>
 
 <button class="totop" id="totop" type="button" aria-label="Remonter en haut du site" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12z" fill="#ECEDEF"/></svg></button>
 
@@ -422,8 +435,8 @@ function bar(){
   sizes();
 }
 function toast(t,copy){
-  var m=$('msg');$('msgt').textContent=t;$('msgb').hidden=!copy;m.hidden=false;
-  clearTimeout(toast.t);toast.t=setTimeout(function(){m.hidden=true},copy?12000:6000);
+  var m=$('msg');$('msgt').textContent=t;$('msgb').hidden=!copy;$('msgs').hidden=!copy;m.hidden=false;
+  clearTimeout(toast.t);if(!copy)toast.t=setTimeout(function(){m.hidden=true},6000);
 }
 
 function play(id,reveal){
@@ -501,8 +514,9 @@ $('bmin').addEventListener('input',range);$('bmax').addEventListener('input',ran
 $('reset').addEventListener('click',function(){fam='Tout';keys.clear();text='';$('q').value='';$('q2').value='';initRange();document.querySelectorAll('#keys .key').forEach(function(k){k.setAttribute('aria-pressed','false')});render()});
 $('send').addEventListener('click',function(e){
   if(this.getAttribute('aria-disabled')==='true'){e.preventDefault();return}
-  toast('Ton mail est prêt à envoyer. S’il ne s’ouvre pas, copie ta sélection et écris-moi à '+P.mail+' ou sur Instagram (@levitationbeats).',true);
+  toast('Ton mail est prêt : envoie-le depuis ta messagerie. S’il ne s’ouvre pas, copie ta sélection et écris-moi à '+P.mail+' ou sur Instagram (@levitationbeats). Ensuite :',true);
 });
+$('msgx').addEventListener('click',function(){$('msg').hidden=true});
 $('msgb').addEventListener('click',function(){
   var t='À : '+P.mail+'\nObjet : Beatstore : ma sélection ('+sel.size+')\n\n'+mailBody();
   (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('Sélection copiée. Colle-la dans un mail à '+P.mail+'.')},function(){toast('Copie impossible ici. Écris-moi à '+P.mail+' avec les titres choisis.')});
