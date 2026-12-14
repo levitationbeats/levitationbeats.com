@@ -11,13 +11,19 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E0F11'/%3E%3Cpath d='M9 8h4v13h8v3H9z' fill='%23DA2028'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<meta name="description" content="Les instrumentales de Levitation Beats en licence exclusive : 399 $US, contrat, MP3, WAV et stems. Écoute, choisis, je te réponds en moins de 24 h.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://levitationbeats.com/beatstore/">
+<meta property="og:title" content="Beatstore | Levitation Beats">
+<meta property="og:description" content="Mes instrus en licence exclusive : 399 $US, contrat, MP3, WAV et stems. La prod n'appartient qu'à toi.">
+<meta property="og:image" content="https://levitationbeats.com/reworks/assets/davis.jpg">
 <style>
 :root{--bg:#0E0F11;--card:#15171A;--card2:#1B1E22;--ink:#ECEDEF;--grey:#9AA0A8;--line:#25282D;--line2:#343840;--red:#DA2028;--mono:"JetBrains Mono",ui-monospace,monospace;--sans:"Bricolage Grotesque",Lato,system-ui,sans-serif;--ban:0px;--bar:120px}
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased}
+body{font-variant-numeric:tabular-nums;margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.4;-webkit-font-smoothing:antialiased}
 button{font-family:inherit;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}
 button:focus-visible,a:focus-visible,input:focus-visible,.track:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .page{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
@@ -99,7 +105,7 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
 .take{width:130px;min-height:44px;border-radius:999px;font-size:15px;font-weight:600;border:1px solid var(--line2);background:transparent}
 .take[aria-pressed=true]{border-color:var(--red);background:var(--red);color:#fff}
 .empty{padding:40px 20px;text-align:center;color:var(--grey)}
-.tail{padding:20px;display:flex;flex-direction:column;gap:16px;border-top:1px solid var(--line)}
+.tail{scroll-margin-top:calc(var(--ban) + 16px);display:flex;flex-direction:column;gap:16px;width:100%;max-width:880px;margin:24px auto 0}
 .maj{font-size:13px;color:var(--grey);line-height:1.5}
 .rw{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
 .rw>div{display:flex;flex-direction:column;gap:4px;flex:1 1 320px}
@@ -133,17 +139,15 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
 .msg button{flex:0 0 auto;min-height:36px;padding:0 14px;border-radius:999px;border:0;background:var(--bg);color:var(--ink);font-size:13px;font-weight:700}
 
 /* Bureau : interface en un écran, la liste défile dans son cadre */
-@media (min-width:1024px) and (min-height:780px){
- .page{height:100vh;height:100dvh;overflow:hidden}
- .layout{flex-wrap:nowrap;align-items:stretch}
- aside{overflow-y:auto;padding-right:6px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
- .wrap{padding-bottom:20px}
+@media (min-width:1024px){
+ .layout{flex-wrap:nowrap}
+ aside{position:sticky;top:calc(var(--ban) + 12px);max-height:calc(100vh - var(--ban) - var(--bar) - 24px);overflow-y:auto;padding-right:6px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
 }
 @media (max-width:1280px){.sum small{display:none}}
 @media (max-width:1100px){.sum b{white-space:normal;text-align:right}.row,.head{grid-template-columns:56px minmax(0,1fr) 90px 80px 130px}.row .tags,.head .htags{display:none}}
 
 /* Mobile */
-@media not all and (min-width:1024px) and (min-height:780px){
+@media all{
  .list{flex:none;max-height:calc(100vh - var(--ban) - var(--bar) - 12px);max-height:calc(100dvh - var(--ban) - var(--bar) - 12px)}
  .layout{flex:none}
  main{align-self:stretch}
@@ -175,13 +179,55 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
  .row .mono{display:none}
  .meta{display:block}
  .take{width:104px}
- .tail{padding:16px}.rw{padding:18px}.rw a{width:100%}
+ .rw{padding:18px}.rw a{width:100%}
  .bar{grid-template-columns:minmax(0,1fr) auto;row-gap:8px;column-gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
  .now{grid-column:1;grid-row:1}.now .art{flex-basis:40px;height:40px}.now b{font-size:15px}
  .ctl{grid-column:2;grid-row:1}.ctl .prog{display:none}.btns{gap:2px}
  .sum{grid-column:1/-1;grid-row:2;justify-content:space-between}.sum>div{text-align:left}
  .sum small{display:none}.sum b{font-size:14px;white-space:normal}
  .track-m{display:flex;grid-column:1/-1;grid-row:3;height:20px}
+}
+/* Cohérence REWORKS (variante 50/50) */
+:root{--bg:#1F1C19;--card:#2A2724;--card2:#35302B;--ink:#F7F1EA;--grey:#B3AA9E;--line:#3A342E;--line2:#4A433C;--sans:"Lato","Helvetica Neue",Arial,sans-serif;--mono:"Lato","Helvetica Neue",Arial,sans-serif;--disp:"Archivo","Arial Black","Helvetica Neue",Arial,sans-serif}
+header{background:radial-gradient(ellipse at 85% 0,rgba(218,32,40,.22),transparent 55%)}
+.logo,.mlogo{font-family:var(--disp)}
+h1{font-family:var(--disp);font-weight:900;font-stretch:112%;text-transform:uppercase;font-size:52px}
+.lab{font-family:var(--disp);font-weight:800}
+.chip,.take,.cta,.rw a,.filtbtn,.morebtn{border-radius:4px;text-transform:uppercase;letter-spacing:.07em;font-family:var(--disp);font-weight:800;font-size:13px}
+.key,.tags span,.msearch,.search{border-radius:4px}
+.list,.price,.rw,.faq{border-radius:6px}
+.ttl{font-family:var(--disp);font-weight:800;text-transform:uppercase}
+.price{border-left:4px solid var(--red)}
+.price .big b{font-family:var(--disp);font-weight:900}
+.rw{background:var(--red);border:0}.rw span{color:#fff}.rw a{border-color:#fff;color:#fff}
+.ib.pp{background:var(--red)}.ib.pp path{fill:#fff}
+.cta[aria-disabled=true]{opacity:1;background:transparent;border:1px solid var(--line2);color:var(--grey)}
+.sm{display:none}
+.who{display:flex;align-items:center;gap:14px;max-width:620px}
+.who img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none;border:2px solid var(--red)}
+.who p{margin:0;font-size:14px;line-height:1.5;color:var(--grey)}.who b{color:var(--ink);font-weight:700}
+.steps2,.get2{margin:0;font-size:14px;color:var(--grey);line-height:1.5}
+.faqlink{color:var(--ink);white-space:nowrap}
+.steps2 b,.get2 b{color:var(--ink)}.steps2 i{font-style:normal;color:var(--red);font-family:var(--mono);font-weight:600;margin-right:4px}
+.morebtn{display:none;min-height:40px;padding:0 14px;border:1px dashed var(--line2);background:transparent}
+@media (min-width:761px){.chips.fold .chip.x{display:none}.chips.fold~.morebtn{display:inline-flex;align-items:center;align-self:flex-start}.morebtn{display:inline-flex;align-items:center;align-self:flex-start}}
+.faq{background:var(--card2);border:1px solid var(--line);padding:6px 22px}
+.faq h2{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:20px;margin:14px 0 6px}
+.faq details{border-top:1px solid var(--line)}.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;list-style:none;padding:14px 28px 14px 0;font-weight:700;font-size:15px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:12px;color:var(--red);font-weight:800;font-size:18px}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 14px;color:var(--grey);font-size:14px;line-height:1.6}
+.faq a,.contact a{color:var(--ink)}
+.contact{margin:0;font-size:14px;color:var(--grey);line-height:1.5}
+@media (max-width:760px){
+ h1{font-size:34px}.intro{display:none}
+ .banner span{display:none}
+ .sm{display:block}.lg{display:none}
+ .who img{width:40px;height:40px}.who p{font-size:13px}
+ .top{gap:10px}.top .r{gap:6px}
+ .faq{padding:4px 16px}
 }
 @media (prefers-reduced-motion:no-preference){.chip,.take,.key,.cta{transition:background .15s,border-color .15s,color .15s}}
 </style>
@@ -204,10 +250,12 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
   <div class="l">
    <h1>Beatstore</h1>
    <p class="intro">Voici mes instrumentales disponibles en licence exclusive.</p>
+   <div class="who"><img src="../reworks/assets/davis.jpg" alt="Davis, producteur de Levitation Beats" width="52" height="52" loading="lazy" onerror="this.remove()"><p class="lg"><b>Davis, producteur à Montréal.</b> 20 ans de composition, +50 prods placées, +1&nbsp;M de streams cumulés, +10 sons diffusés sur Sirius&nbsp;XM.</p><p class="sm"><b>Davis, producteur à Montréal.</b> +50 prods placées, +1&nbsp;M de streams, Sirius&nbsp;XM.</p></div>
   </div>
   <div class="r">
-   <div class="steps"><div class="p"><b>1</b>J'écoute</div><div class="p"><b>2</b>Je coche</div><div class="p"><b>3</b>J'envoie</div><span class="t">Je te réponds en moins de 24 h.</span></div>
-   <div class="get">Tu reçois <span class="pill">le contrat</span><span class="pill">le MP3</span><span class="pill">le WAV</span><span class="pill">les stems</span> tout est déjà mixé.</div>
+   <p class="lg steps2"><i>1</i><b>Tu écoutes</b>, <i>2</i><b>tu coches</b>, <i>3</i><b>tu envoies.</b> Je te réponds en moins de 24&nbsp;h. <a class="faqlink" href="#faq">Questions fréquentes</a></p>
+   <p class="sm get2"><b>Contrat, MP3, WAV et stems</b>, déjà mixés. Réponse en moins de 24&nbsp;h.</p>
+   <p class="lg get2">Tu reçois <b>le contrat, le MP3, le WAV et les stems</b>, tout est déjà mixé.</p>
   </div>
  </div>
 
@@ -215,12 +263,13 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
   <aside>
    <div class="price">
     <div class="lab">Prix unique, toutes les prods</div>
-    <div class="big"><b id="pNow">399 $<small class="cur">USD</small></b></div>
-    <small>Taxe comprise</small>
+    <div class="big"><b id="pNow">399 $<small class="cur">US</small></b></div>
+    <small>Taxes comprises</small>
    </div>
    <div class="fgroup" id="fgStyle">
     <div class="lab">Style</div>
-    <div class="chips styles" id="styles"></div>
+    <div class="chips styles fold" id="styles"></div>
+    <button class="morebtn" id="morebtn" type="button"></button>
     <button class="filtbtn" id="filtbtn" type="button" aria-expanded="false" aria-controls="fx">Plus de filtres</button>
    </div>
    <div class="fx" id="fx">
@@ -241,21 +290,32 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
   <main>
    <div class="count" id="count" aria-live="polite"></div>
    <div class="list">
-    <div class="lhead" id="lhead"><label class="search msearch"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" stroke="#9AA0A8" stroke-width="2" fill="none"/><path d="M15 15l5 5" stroke="#9AA0A8" stroke-width="2" stroke-linecap="round"/></svg><input id="q2" type="search" placeholder="Chercher une prod, un style, un BPM" autocomplete="off" enterkeyhint="search" aria-label="Chercher une prod, un style ou un BPM"></label></div>
-    <div class="head"><span></span><span>TITRE</span><span class="htags">TAGS</span><span>BPM</span><span>TON</span><span></span></div>
+    <div class="lhead" id="lhead"><label class="search msearch"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6" stroke="#9AA0A8" stroke-width="2" fill="none"/><path d="M15 15l5 5" stroke="#9AA0A8" stroke-width="2" stroke-linecap="round"/></svg><input id="q2" type="search" placeholder="Titre, style, BPM" autocomplete="off" enterkeyhint="search" aria-label="Chercher une prod, un style ou un BPM"></label></div>
+    <div class="head"><span></span><span>TITRE</span><span class="htags">STYLE</span><span>BPM</span><span>TON</span><span></span></div>
     <div class="scroller" id="scroller">
      <div id="rows"></div>
-     <div class="tail">
-      <div class="rw">
-       <div><b>Tu ne trouves pas ton bonheur ?</b><span>On refait une prod sur mesure autour de ta voix ou de ton idée.</span></div>
-       <a id="rwlink" href="https://levitationbeats.com/reworks">Découvrir les REWORKS</a>
-      </div>
-      <div class="maj" id="maj"></div>
-     </div>
     </div>
    </div>
   </main>
  </div>
+  <section class="tail" id="faq">
+      <div class="rw">
+       <div><b>Tu ne trouves pas ton bonheur ?</b><span>On refait une prod sur mesure autour de ta voix ou de ton idée.</span></div>
+       <a id="rwlink" href="https://levitationbeats.com/reworks" target="_blank" rel="noopener">Découvrir les REWORKS</a>
+      </div>
+      <div class="faq">
+       <h2>Questions fréquentes</h2>
+       <details><summary>C'est quoi, une licence exclusive ?</summary><p>La prod est à toi seul. Je la retire de mon catalogue et personne d'autre ne pourra l'utiliser, dans le monde entier et sans limite de durée.</p></details>
+       <details><summary>Qu'est-ce que je reçois ?</summary><p>Le contrat, le MP3, le WAV et les stems. Tout est déjà mixé.</p></details>
+       <details><summary>Comment ça se passe ?</summary><p>Tu coches tes prods et tu envoies. Je te réponds en moins de 24&nbsp;h avec le contrat et un lien de paiement sécurisé. Tu reçois les fichiers après le paiement.</p></details>
+       <details><summary>Je peux payer en dollars canadiens ou en euros ?</summary><p>Le prix est en dollars américains, taxes comprises. Ta banque fait la conversion.</p></details>
+       <details><summary>Je peux faire modifier la prod ?</summary><p>Elle est vendue telle quelle. Pour une prod construite autour de ta voix, c'est <a href="https://levitationbeats.com/reworks" target="_blank" rel="noopener">REWORKS</a>.</p></details>
+       <details><summary>Et si la prod vient de partir ?</summary><p>Je te le dis tout de suite et je t'en propose une proche.</p></details>
+       <details><summary>Et les droits d'auteur ?</summary><p>Tu gardes 100&nbsp;% de ton master et 50&nbsp;% des droits d'auteur pour tes paroles. En tant que compositeur, je garde 50&nbsp;% des droits d'auteur (SOCAN), 10&nbsp;% des redevances du master et 20&nbsp;% des droits d'interprète. Le crédit « Prod by Levitation Beats » est obligatoire. Tout est écrit dans le contrat que tu signes.</p></details>
+      </div>
+      <p class="contact">Une question avant de choisir ? Écris-moi à <a href="mailto:levitation.beats@gmail.com">levitation.beats@gmail.com</a> ou sur Instagram, <a href="https://instagram.com/levitationbeats" target="_blank" rel="noopener">@levitationbeats</a>.</p>
+      <div class="maj" id="maj"></div>
+     </section>
 </div>
 
 <div class="bar" id="bar">
@@ -269,7 +329,7 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
   <div class="prog"><span id="tcur">0:00</span><div class="track" id="track" role="slider" aria-label="Position dans l'extrait" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" tabindex="0"><div><i id="fill"></i></div></div><span id="tdur">1:30</span></div>
  </div>
  <div class="sum">
-  <div><b id="sum">Aucune prod choisie</b><small id="sub">Réponse en moins de 24 h, avec le contrat et le lien de paiement</small></div>
+  <div><b id="sum">Coche au moins une prod pour envoyer</b><small id="sub">Réponse en moins de 24 h, avec le contrat et le lien de paiement</small></div>
   <a class="cta" id="send" href="#" aria-disabled="true">Envoyer</a>
  </div>
  <div class="track track-m" id="trackm"><div><i id="fillm"></i></div></div>
@@ -290,22 +350,22 @@ var au=$('au');
 var PLAY='M8 5v14l11-7z',PAUSE='M6 5h4v14H6zM14 5h4v14h-4z';
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
-function money(n){return n.toLocaleString('fr-FR').replace(/[  ]/g,' ')+' $ USD'}
+function money(n){return n.toLocaleString('fr-FR').replace(/[  ]/g,' ')+' $US'}
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 function price(){return P.prix}
 function sizes(){var s=document.documentElement.style;s.setProperty('--ban',$('topfix').offsetHeight+'px');s.setProperty('--bar',$('bar').offsetHeight+'px')}
 
 function banner(){
   var b=$('banner');
-  b.innerHTML='<strong>Licence exclusive à '+P.prix+' $<small class="cur">USD</small> l\u2019instru, taxe comprise.</strong><span>La prod sort de mon catalogue et n\u2019appartient qu\u2019à toi.</span>';
-  b.hidden=false;$('pNow').innerHTML=P.prix+' $<small class="cur">USD</small>';
+  b.innerHTML='<strong>Licence exclusive à '+P.prix+' $<small class="cur">US</small> l\u2019instru, taxes comprises.</strong><span>La prod sort de mon catalogue, personne d\u2019autre ne pourra l\u2019utiliser.</span>';
+  b.hidden=false;$('pNow').innerHTML=P.prix+' $<small class="cur">US</small>';
   sizes();
 }
 
 function filt(){
   var q=norm(text).split(/\s+/).filter(Boolean);
   shown=all.filter(function(x){
-    if(fam!=='Tout'&&x.fam!==fam)return false;
+    if(fam==='__sel'){if(!sel.has(x.id))return false}else if(fam!=='Tout'&&x.fam!==fam)return false;
     if(x.bpm<bmin||x.bpm>bmax)return false;
     if(keys.size&&!keys.has(x.key))return false;
     if(q.length){var h=norm(x.title+' '+x.fam+' '+x.tags.join(' ')+' '+x.bpm+' '+x.key);for(var i=0;i<q.length;i++)if(h.indexOf(q[i])<0)return false}
@@ -323,13 +383,20 @@ function rowHtml(x){
    '<button type="button" class="take" data-a="take" aria-pressed="'+on+'">'+(on?'Choisie ✓':'Je prends')+'</button></div>';
 }
 function render(){
+  if(fam==='__sel'&&!sel.size)fam='Tout';
   filt();
   $('rows').innerHTML=shown.length?shown.map(rowHtml).join(''):'<div class="empty">Aucune prod ne correspond. Essaie d’élargir les filtres.</div>';
   $('count').textContent=shown.length+(shown.length>1?' prods disponibles':' prod disponible');
-  var c={};all.forEach(function(x){c[x.fam]=(c[x.fam]||0)+1});
-  $('styles').innerHTML=['Tout'].concat(Object.keys(c).sort(function(a,b){return c[b]-c[a]})).map(function(f){return '<button type="button" class="chip" data-f="'+f+'" aria-pressed="'+(fam===f)+'">'+f+'<i>'+(f==='Tout'?all.length:c[f])+'</i></button>'}).join('');
+  chips();
   $('scroller').scrollTop=0;
   filtLabel();bar();
+}
+function chips(){
+  var c={};all.forEach(function(x){c[x.fam]=(c[x.fam]||0)+1});
+  if(fam==='__sel'&&!sel.size)fam='Tout';
+  var fs=Object.keys(c).sort(function(a,b){return c[b]-c[a]});
+  $('styles').innerHTML=(sel.size?'<button type="button" class="chip" data-f="__sel" aria-pressed="'+(fam==='__sel')+'">Ma sélection<i>'+sel.size+'</i></button>':'')+['Tout'].concat(fs).map(function(f,i){return '<button type="button" class="chip'+(i>6&&fam!==f?' x':'')+'" data-f="'+f+'" aria-pressed="'+(fam===f)+'">'+f+'<i>'+(f==='Tout'?all.length:c[f])+'</i></button>'}).join('');
+  var hid=Math.max(0,fs.length-6);$('morebtn').textContent=$('styles').classList.contains('fold')?'+ '+hid+' styles':'Moins de styles';$('morebtn').hidden=!hid;
 }
 function advCount(){return (bmin>lo||bmax<hi?1:0)+keys.size}
 function filtLabel(){
@@ -344,7 +411,7 @@ function mailBody(){
 }
 function bar(){
   var n=sel.size,s=$('send');
-  $('sum').textContent=n?n+(n>1?' prods':' prod')+' · '+money(n*price())+', taxe comprise':'Aucune prod choisie';
+  $('sum').textContent=n?n+(n>1?' prods':' prod')+' · '+money(n*price())+', taxes comprises':'Coche au moins une prod pour envoyer';
   s.setAttribute('aria-disabled',n?'false':'true');
   s.href=n?'mailto:'+P.mail+'?subject='+encodeURIComponent('Beatstore : ma sélection ('+n+')')+'&body='+encodeURIComponent(mailBody()):'#';
   var x=all.filter(function(y){return y.id===cur})[0];
@@ -417,9 +484,10 @@ $('rows').addEventListener('click',function(e){
   else{
     if(sel.has(id))sel.delete(id);else sel.add(id);
     b.setAttribute('aria-pressed',sel.has(id));b.textContent=sel.has(id)?'Choisie ✓':'Je prends';
-    store('lb-beatstore-sel',JSON.stringify(Array.from(sel)));bar();
+    store('lb-beatstore-sel',JSON.stringify(Array.from(sel)));if(fam==='__sel')render();else{chips();bar()}
   }
 });
+$('morebtn').addEventListener('click',function(){$('styles').classList.toggle('fold');chips()});
 $('styles').addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(!b)return;fam=b.getAttribute('data-f');render()});
 $('keys').addEventListener('click',function(e){var b=e.target.closest('[data-k]');if(!b)return;var k=b.getAttribute('data-k');if(keys.has(k))keys.delete(k);else keys.add(k);b.setAttribute('aria-pressed',keys.has(k));render()});
 ['q','q2'].forEach(function(i){$(i).addEventListener('input',function(e){text=e.target.value;$('q').value=text;$('q2').value=text;render()})});
@@ -433,7 +501,7 @@ $('bmin').addEventListener('input',range);$('bmax').addEventListener('input',ran
 $('reset').addEventListener('click',function(){fam='Tout';keys.clear();text='';$('q').value='';$('q2').value='';initRange();document.querySelectorAll('#keys .key').forEach(function(k){k.setAttribute('aria-pressed','false')});render()});
 $('send').addEventListener('click',function(e){
   if(this.getAttribute('aria-disabled')==='true'){e.preventDefault();return}
-  toast('Ton mail est prêt à envoyer. S’il ne s’ouvre pas, copie ta sélection et écris-moi à '+P.mail+'.',true);
+  toast('Ton mail est prêt à envoyer. S’il ne s’ouvre pas, copie ta sélection et écris-moi à '+P.mail+' ou sur Instagram (@levitationbeats).',true);
 });
 $('msgb').addEventListener('click',function(){
   var t='À : '+P.mail+'\nObjet : Beatstore : ma sélection ('+sel.size+')\n\n'+mailBody();
