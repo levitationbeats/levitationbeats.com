@@ -1,9 +1,7 @@
 {
- "maj": "2026-11-27",
+ "maj": "2026-12-13",
  "promo": {
-  "prix": 349,
-  "normal": 589,
-  "fin": "2027-01-04T23:59:59-05:00",
+  "prix": 399,
   "mail": "levitation.beats@gmail.com",
   "reworks": "https://levitationbeats.com/reworks"
  },
@@ -109,17 +107,6 @@
    "fam": "Reggaeton",
    "tags": [
     "Reggaeton"
-   ]
-  },
-  {
-   "id": "love-me",
-   "title": "LOVE ME",
-   "bpm": 142,
-   "key": "Fmin",
-   "fam": "Drill",
-   "tags": [
-    "Drill",
-    "guitar"
    ]
   },
   {

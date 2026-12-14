@@ -42,7 +42,8 @@ header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:s
 .top .l{flex:1 1 440px;display:flex;flex-direction:column;gap:10px}
 .top .r{flex:0 1 auto;display:flex;flex-direction:column;gap:12px}
 h1{margin:0;font-size:38px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
-.intro{margin:0;font-size:18px;line-height:1.45;max-width:560px}
+.intro{margin:0;font-size:18px;line-height:1.45;max-width:600px}
+.filt{margin:0;font-size:14px;color:var(--grey);line-height:1.5;max-width:600px}
 .steps{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;font-size:14px}
 .steps .p{display:flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);white-space:nowrap}
 .steps b{font-family:var(--mono);color:var(--red);font-weight:600}
@@ -201,6 +202,7 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
   <div class="l">
    <h1>Beatstore</h1>
    <p class="intro">Voici mes instrumentales disponibles en licence exclusive.</p>
+   <p class="filt">Ce n'est pas pour toi si tu cherches un beat en location à petit prix, ou une musique pour une vidéo ou un film.</p>
   </div>
   <div class="r">
    <div class="steps"><div class="p"><b>1</b>J'écoute</div><div class="p"><b>2</b>Je coche</div><div class="p"><b>3</b>J'envoie</div><span class="t">Je te réponds en moins de 24 h.</span></div>
@@ -212,8 +214,8 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:10px;mi
   <aside>
    <div class="price">
     <div class="lab">Prix unique, toutes les prods</div>
-    <div class="big"><b id="pNow">349 $ CA</b><s id="pOld">589 $ CA</s></div>
-    <small id="pSub">Taxe comprise</small>
+    <div class="big"><b id="pNow">399 USD</b></div>
+    <small>Taxe comprise</small>
    </div>
    <div class="fgroup" id="fgStyle">
     <div class="lab">Style</div>
@@ -287,22 +289,15 @@ var au=$('au');
 var PLAY='M8 5v14l11-7z',PAUSE='M6 5h4v14H6zM14 5h4v14h-4z';
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
-function money(n){return n.toLocaleString('fr-FR').replace(/[  ]/g,' ')+' $ CA'}
+function money(n){return n.toLocaleString('fr-FR').replace(/[  ]/g,' ')+' USD'}
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
-function promoOn(){return Date.now()<new Date(P.fin).getTime()}
-function price(){return promoOn()?P.prix:P.normal}
+function price(){return P.prix}
 function sizes(){var s=document.documentElement.style;s.setProperty('--ban',$('topfix').offsetHeight+'px');s.setProperty('--bar',$('bar').offsetHeight+'px')}
 
 function banner(){
-  var b=$('banner'),pn=$('pNow'),po=$('pOld'),ps=$('pSub');
-  var fin=new Date(P.fin),dfmt=fin.toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'America/Toronto'}).replace(/^1 /,'1er ');
-  if(promoOn()){
-    var tz=function(x){var p=x.toLocaleDateString('en-CA',{timeZone:'America/Toronto'}).split('-');return Date.UTC(+p[0],p[1]-1,+p[2])},d=Math.round((tz(fin)-tz(new Date()))/864e5),t=d>1?'Plus que '+d+' jours':'Dernier jour';
-    b.innerHTML='<strong>'+t+'</strong><span>'+P.prix+' $ CA (taxe comprise) l’instru au lieu de '+P.normal+' $ CA, jusqu’au '+esc(dfmt)+'.</span>';
-    b.hidden=false;pn.textContent=P.prix+' $ CA';po.textContent=P.normal+' $ CA';po.hidden=false;ps.textContent='Taxe comprise, jusqu’au '+dfmt;
-  }else{
-    b.hidden=true;pn.textContent=P.normal+' $ CA';po.hidden=true;ps.textContent='Taxe comprise';
-  }
+  var b=$('banner');
+  b.innerHTML='<strong>Licence exclusive à '+P.prix+' USD l\u2019instru, taxe comprise.</strong><span>La prod sort de mon catalogue et n\u2019appartient qu\u2019à toi.</span>';
+  b.hidden=false;$('pNow').textContent=P.prix+' USD';
   sizes();
 }
 
@@ -344,11 +339,11 @@ function filtLabel(){
 
 function mailBody(){
   var l=all.filter(function(x){return sel.has(x.id)}).map(function(x){return '- '+x.title+' ('+x.bpm+' BPM'+(x.key?', '+x.key:'')+')'});
-  return 'Salut,\n\nJe prends :\n'+l.join('\n')+'\n\nMon nom d’artiste : \n';
+  return 'Salut,\n\nJe prends :\n'+l.join('\n')+'\n\nMon nom d’artiste : \nLe projet (single, EP, album) : \nDate de sortie prévue : \n';
 }
 function bar(){
   var n=sel.size,s=$('send');
-  $('sum').textContent=n?n+(n>1?' prods':' prod')+' · '+money(n*price())+' (taxe comprise)':'Aucune prod choisie';
+  $('sum').textContent=n?n+(n>1?' prods':' prod')+' · '+money(n*price())+' taxe comprise':'Aucune prod choisie';
   s.setAttribute('aria-disabled',n?'false':'true');
   s.href=n?'mailto:'+P.mail+'?subject='+encodeURIComponent('Beatstore : ma sélection ('+n+')')+'&body='+encodeURIComponent(mailBody()):'#';
   var x=all.filter(function(y){return y.id===cur})[0];
@@ -457,7 +452,7 @@ function boot(d){
   var s=store('lb-beatstore-sel');
   if(s){try{JSON.parse(s).forEach(function(i){if(all.some(function(x){return x.id===i}))sel.add(i)})}catch(e){}}
   var b=all.map(function(x){return x.bpm});lo=Math.min.apply(null,b);hi=Math.max.apply(null,b);
-  initRange();banner();render();setInterval(banner,36e5);
+  initRange();banner();render();
 }
 var mq=window.matchMedia('(max-width:760px)');
 function place(){
