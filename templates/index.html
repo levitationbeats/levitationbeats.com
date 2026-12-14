@@ -327,9 +327,9 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
 .reel-box iframe{width:100%;height:100%;border:0}
 .reels2{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:1.6rem;margin-top:2rem}
 /* Ligne produit (v2) */
-.prod{display:grid;grid-template-columns:300px 1fr;gap:clamp(1.6rem,5vw,4rem);align-items:start}
+.prod{display:grid;grid-template-columns:330px 1fr;gap:clamp(1.6rem,5vw,4rem);align-items:start}
 .prod + .prod{margin-top:clamp(3rem,7vw,5rem)}
-.prod.flip{grid-template-columns:1fr 300px}
+.prod.flip{grid-template-columns:1fr 330px}
 .prod.flip .reel,.prod.flip .reel-box{order:2}
 .prod .kicker{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:.4rem}
 .prod h2{margin-bottom:.4rem}
@@ -358,6 +358,12 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
 .dark .slot,.proof .slot{border-color:rgba(255,255,255,.25);background:transparent;color:#CFC6BA}
 @media (max-width:900px){.offers{grid-template-columns:1fr}.prod,.prod.flip{grid-template-columns:1fr}.prod .reel,.prod .reel-box{max-width:300px;order:0!important}.choose{grid-template-columns:1fr}}
 @media (max-width:620px){.reels2{grid-template-columns:1fr 1fr;gap:.8rem}.cmp{font-size:.85rem}.cmp th,.cmp td{padding:.6rem .5rem}}
+.tcol > div + div{margin-top:1.6rem}
+.reel-box{aspect-ratio:auto;background:none;border-radius:0;overflow:visible}
+.reel-box .instagram-media{margin:0!important;min-width:0!important;width:100%!important}
+/* Deux polices : Archivo large pour les titres, Lato pour tout le reste */
+h3,.tagline,.proof p.about-key,.kicker,.reel .cap{font-family:var(--body);font-stretch:100%}
+h1,h2,.price .now,.amount,.stats b,.reel .ttl{font-family:var(--display);font-stretch:125%}
 </style>
 </head>
 <body>
@@ -376,11 +382,17 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
         <div class="cta-row"><a class="btn" href="#offres">Voir les templates</a><a class="btn ghost" href="#pack">Le pack complet</a></div>
         <p class="price-line"><strong>Dès 17&nbsp;$US</strong>, taxes comprises. Guide PDF et vidéo explicative pour chaque template.</p>
       </div>
-      <figure class="guides">
-        <img class="g1" src="/templates/assets/guide-record.jpg" alt="Première page du guide PDF du Template Record" width="520" height="570">
-        <img class="g2" src="/templates/assets/guide-mixage.jpg" alt="Première page du guide de mixage du Template Beatmaking" width="520" height="570">
-        <figcaption>Les guides PDF livrés avec les templates. Extraits réels.</figcaption>
-      </figure>
+      <div class="inbox" aria-label="Exemple de l'e-mail de livraison du Pack complet">
+        <div class="inbox-head"><span class="dot"></span><div><b>Tes fichiers Levitation Beats</b><span>De : levitation.beatstore@gmail.com · dans les 5 minutes</span></div></div>
+        <ul class="files">
+          <li><i class="ic flp">FLP</i><div><b>Template Record</b><span>Chaîne voix, effets d'origine, TDR Nova</span></div></li>
+          <li><i class="ic flp">FLP</i><div><b>Template Beatmaking</b><span>Avec et sans effets, 6 samples</span></div></li>
+          <li><i class="ic pdf">PDF</i><div><b>Guide du Template Record</b><span>Installation et utilisation</span></div></li>
+          <li><i class="ic pdf">PDF</i><div><b>Guide de mixage</b><span>Ma méthode et la structure d'une instru</span></div></li>
+          <li><i class="ic wav">IR</i><div><b>3 réponses impulsionnelles</b><span>Pour le Convolver</span></div></li>
+        </ul>
+        <p class="inbox-foot">Exemple : contenu du Pack complet</p>
+      </div>
     </div>
   </div>
 </section>
@@ -395,7 +407,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
         <ul class="checks"><li>Un projet FL Studio d'enregistrement voix prêt à l'emploi</li><li>Effets d'origine déjà placés : Limiter, Parametric EQ 2, Delay 3, Reeverb 2, Convolver, Chorus, Flanger, Love Philter, Blood Overdrive, PanOMatic</li><li>TDR Nova (plugin gratuit, lien fourni)</li><li>3 réponses impulsionnelles pour le Convolver</li><li>Guide PDF du Template Record et vidéo explicative</li><li>LISEZ-MOI avec l'installation pas à pas</li></ul>
         <div class="buy"><div class="price" data-price="record"><span class="now">27 $US</span><s class="was">27 $US</s></div><a class="btn" data-buy="record" href="https://buy.stripe.com/cNicN50w1bJs4bb7vvfQI0d">Acheter le Record</a></div>
         <p class="compat">FL Studio 20 ou plus récent · Windows et Mac</p>
-        <figure class="shot"><img src="/templates/assets/apercu-record-mixer.jpg" alt="Aperçu réel : le mixer du Template Record, voix rangées par bus et envois d'effets" loading="lazy"><figcaption>Aperçu réel : le mixer du Template Record, voix rangées par bus et envois d'effets</figcaption></figure>
       </div>
     </div>
     <div class="prod flip">
@@ -407,7 +418,6 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
         <ul class="checks"><li>2 versions : avec effets et sans effets</li><li>Avec effets : delays, reverbs, EQ, compresseur multibande, soft clipper et PanOMatic déjà placés</li><li>Sans effets : un point de départ nu pour tout régler toi-même</li><li>6 samples inclus : fills et reverse FX</li><li>Guide de mixage PDF : ma méthode et la structure d'une instru</li><li>Vidéo explicative du template</li><li>Uniquement des plugins d'origine FL Studio</li></ul>
         <div class="buy"><div class="price" data-price="beat"><span class="now">27 $US</span><s class="was">27 $US</s></div><a class="btn" data-buy="beat" href="https://buy.stripe.com/8x228r7YtcNwdLLbLLfQI0e">Acheter le Beatmaking</a></div>
         <p class="compat">FL Studio 20 ou plus récent · Windows et Mac</p>
-        <figure class="shot"><img src="/templates/assets/apercu-beatmaking-mixer.jpg" alt="Aperçu réel : le mixer du Template Beatmaking, extrait du guide de mixage" loading="lazy"><figcaption>Aperçu réel : le mixer du Template Beatmaking, extrait du guide de mixage</figcaption></figure>
       </div>
     </div>
   </div>
@@ -454,19 +464,19 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
     <h2>Avant de payer</h2>
     <p class="lead">Tout ce qu'il faut savoir, écrit ici et dans les <a href="/templates/conditions/">conditions de vente et la licence</a>.</p>
     <div class="terms-grid">
-      <div><h3>Ce que tu peux faire</h3><ul class="checks">
+      <div class="tcol"><div><h3>Ce que tu peux faire</h3><ul class="checks">
         <li>Utiliser les templates et les samples pour créer, publier et vendre tes propres prods</li>
         <li>Les garder et les réutiliser sur tous tes projets, sans limite de temps</li></ul></div>
       <div><h3>Ce que tu ne peux pas faire</h3><ul class="checks">
-        <li>Revendre, partager ou offrir les fichiers, même modifiés</li></ul></div>
-      <div><h3>Compatibilité</h3><ul class="checks">
-        <li>FL Studio 20 ou plus récent, Windows et Mac</li>
-        <li>Selon ton édition de FL Studio, un plugin d'origine peut manquer : son emplacement reste vide et le reste du projet fonctionne</li></ul></div>
-      <div><h3>Paiement et livraison</h3><ul class="checks">
+        <li>Revendre, partager ou offrir les fichiers, même modifiés</li></ul></div></div>
+      <div class="tcol"><div><h3>Paiement et livraison</h3><ul class="checks">
         <li>Prix en dollars US, taxes comprises, paiement par carte sur la page sécurisée de Stripe</li>
         <li>Fichiers par e-mail en 5 minutes au plus, depuis levitation.beatstore@gmail.com</li>
         <li>Produit numérique livré immédiatement : pas de remboursement</li>
         <li>Un souci d'installation ? Écris-moi, je t'aide jusqu'à ce que le projet s'ouvre</li></ul></div>
+      <div><h3>Compatibilité</h3><ul class="checks">
+        <li>FL Studio 20 ou plus récent, Windows et Mac</li>
+        <li>Selon ton édition de FL Studio, un plugin d'origine peut manquer : son emplacement reste vide et le reste du projet fonctionne</li></ul></div></div>
     </div>
   </div>
 </section>
@@ -516,8 +526,10 @@ footer.site .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:spa
   document.querySelectorAll('.reel[data-reel]').forEach(function(b){
     b.addEventListener('click', function(){
       var box = document.createElement('div'); box.className = 'reel-box';
-      box.innerHTML = '<iframe src="https://www.instagram.com/reel/' + b.dataset.reel + '/embed/" allow="autoplay; encrypted-media" allowfullscreen title="' + b.getAttribute('aria-label') + '"></iframe>';
+      box.innerHTML = '<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/' + b.dataset.reel + '/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/' + b.dataset.reel + '/">Voir la vidéo sur Instagram</a></blockquote>';
       b.replaceWith(box);
+      if (window.instgrm) window.instgrm.Embeds.process();
+      else { var sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.instagram.com/embed.js'; document.body.appendChild(sc); }
     });
   });
   /* Bouton fixe sur mobile, caché quand les prix sont à l'écran */
