@@ -399,7 +399,7 @@ h1,h2,.price .now,.amount,.stats b,.reel .ttl{font-family:var(--display);font-st
 <section id="offres">
   <div class="wrap">
     <div class="prod">
-      <button class="reel brand" data-reel="DgJIVpkKR8D" aria-label="Lire la vidéo du Template Record"><span class="ttl"><small>FL Studio</small>Template<br><span>Record</span></span><span class="play"></span><span class="cap">Template Record<small>Vidéo explicative</small></span></button>
+      <a class="reel brand" href="https://www.instagram.com/reel/DgJIVpkKR8D/" target="_blank" rel="noopener" aria-label="Lire la vidéo du Template Record (Instagram, nouvel onglet)"><span class="ttl"><small>FL Studio</small>Template<br><span>Record</span></span><span class="play"></span><span class="cap">Template Record<small>Vidéo explicative · s'ouvre sur Instagram</small></span></a>
       <div>
         <p class="kicker">Pour enregistrer</p>
         <h2>Template Record</h2>
@@ -410,7 +410,7 @@ h1,h2,.price .now,.amount,.stats b,.reel .ttl{font-family:var(--display);font-st
       </div>
     </div>
     <div class="prod flip">
-      <button class="reel brand" data-reel="Df-7v4vqFn4" aria-label="Lire la vidéo du Template Beatmaking"><span class="ttl"><small>FL Studio</small>Template<br><span>Beatmaking</span></span><span class="play"></span><span class="cap">Template Beatmaking<small>Vidéo explicative</small></span></button>
+      <a class="reel brand" href="https://www.instagram.com/reel/Df-7v4vqFn4/" target="_blank" rel="noopener" aria-label="Lire la vidéo du Template Beatmaking (Instagram, nouvel onglet)"><span class="ttl"><small>FL Studio</small>Template<br><span>Beatmaking</span></span><span class="play"></span><span class="cap">Template Beatmaking<small>Vidéo explicative · s'ouvre sur Instagram</small></span></a>
       <div>
         <p class="kicker">Pour produire</p>
         <h2>Template Beatmaking</h2>
@@ -520,16 +520,6 @@ h1,h2,.price .now,.amount,.stats b,.reel .ttl{font-family:var(--display);font-st
     });
     document.querySelectorAll('[data-buy="' + k + '"]').forEach(function(a){
       if (on) a.href = a.href.split('?')[0] + '?prefilled_promo_code=' + encodeURIComponent(o.code);
-    });
-  });
-  /* Vidéos Instagram chargées seulement au clic (page plus légère) */
-  document.querySelectorAll('.reel[data-reel]').forEach(function(b){
-    b.addEventListener('click', function(){
-      var box = document.createElement('div'); box.className = 'reel-box';
-      box.innerHTML = '<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/' + b.dataset.reel + '/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/' + b.dataset.reel + '/">Voir la vidéo sur Instagram</a></blockquote>';
-      b.replaceWith(box);
-      if (window.instgrm) window.instgrm.Embeds.process();
-      else { var sc = document.createElement('script'); sc.async = true; sc.src = 'https://www.instagram.com/embed.js'; document.body.appendChild(sc); }
     });
   });
   /* Bouton fixe sur mobile, caché quand les prix sont à l'écran */
